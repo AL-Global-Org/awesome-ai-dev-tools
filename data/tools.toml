@@ -1583,3 +1583,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = false
+
+[[tool]]
+name = "Social Fetch"
+url = "https://www.socialfetch.dev"
+category = "rag-and-data"
+blurb = "Social media data API that returns public profiles, posts, comments and transcripts as JSON."
+pick_when = "You want live public social media data for an agent or app, with no scrapers to run."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = false

@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**144 tools.** Links last checked on 2026-12-14.
+**145 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -139,6 +139,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector search engine with filtering, written in Rust. Pick it when you need fast vector search with metadata filters. Apache-2.0, self-hostable, free.
 - [RAGFlow](https://github.com/infiniflow/ragflow) - Open source retrieval engine with deep document understanding. Pick it when you want a ready retrieval system for complex documents. Apache-2.0, self-hostable, free.
 - [sentence-transformers](https://github.com/huggingface/sentence-transformers) - Python library for text embeddings and semantic search. Pick it when you want to create embeddings with open models. Apache-2.0, self-hostable, free.
+- [Social Fetch](https://www.socialfetch.dev) - Social media data API that returns public profiles, posts, comments and transcripts as JSON. Pick it when you want live public social media data for an agent or app, with no scrapers to run. closed source, freemium.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for search and language model workflows. Pick it when you want search, embeddings and pipelines in one library. Apache-2.0, self-hostable, free.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured) - Library for turning many document types into clean text elements. Pick it when you ingest many file formats for retrieval. Apache-2.0, self-hostable, free.
 - [Weaviate](https://github.com/weaviate/weaviate) - Vector database with hybrid search and built-in modules. Pick it when you want hybrid keyword and vector search in one system. custom license, self-hostable, free.
