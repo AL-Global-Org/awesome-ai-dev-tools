@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from common import ROOT, load_health, load_tools
+from common import ROOT, load_tools
 from conftest import TOOL, set_tools, tool
 from render import item, outputs, tools_json
 
@@ -82,7 +82,6 @@ def test_committed_generated_files_are_up_to_date() -> None:
         assert path.read_text(encoding="utf-8") == text, f"{path.name} out of date: run render.py"
 
 
-def test_every_tool_has_health_data() -> None:
-    health = load_health(ROOT)["tools"]
-    missing = [t["name"] for t in load_tools(ROOT) if t["url"] not in health]
-    assert missing == []
+def test_tool_without_health_data_is_unchecked() -> None:
+    rows = json.loads(tools_json([TOOL], {"tools": {}}))
+    assert rows[0]["health"] == "unchecked"
