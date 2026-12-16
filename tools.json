@@ -1586,6 +1586,19 @@
     "pick_when": "You want a minimal agent library you can read in an afternoon."
   },
   {
+    "name": "Social Fetch",
+    "url": "https://www.socialfetch.dev",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": false,
+    "health": "unchecked",
+    "blurb": "Social media data API that returns public profiles, posts, comments and transcripts as JSON.",
+    "pick_when": "You want live public social media data for an agent or app, with no scrapers to run."
+  },
+  {
     "name": "Stagehand",
     "url": "https://github.com/browserbase/stagehand",
     "category": "browser-agents",
