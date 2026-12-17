@@ -1649,3 +1649,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "agentest"
+url = "https://github.com/srpadmanabhuni/agentest"
+category = "evals-and-red-teaming"
+blurb = "Offline, deterministic pytest plugin and CLI that checks what an AI agent did, from recorded traces, no LLM judge."
+pick_when = "You want to test agent behaviour from recorded traces in CI without paying for an LLM judge."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
