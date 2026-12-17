@@ -1638,3 +1638,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "computer-use-mini"
+url = "https://github.com/joenayer/computer-use-mini"
+category = "browser-agents"
+blurb = "Rust MCP daemon and MV3 Chrome bridge for background tab automation, OS accessibility, PTYs, and filesystem control."
+pick_when = "You want an agent to control your signed-in Chrome tabs and desktop without stealing focus or spawning headless browsers."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
