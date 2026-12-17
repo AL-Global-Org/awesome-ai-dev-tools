@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**148 tools.** Links last checked on 2026-12-14.
+**149 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -227,6 +227,7 @@ Let a model drive a browser or a computer.
 
 - [Browser Use](https://github.com/browser-use/browser-use) - Python library that lets a model control a web browser. Pick it when you want an agent that uses websites like a person. MIT, self-hostable, free.
 - [Browserbase](https://www.browserbase.com) - Hosted headless browsers for agents and automation. Pick it when you want managed browsers and accept a paid service. closed source, paid.
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Rust MCP daemon and MV3 Chrome bridge for background tab automation, OS accessibility, PTYs, and filesystem control. Pick it when you want an agent to control your signed-in Chrome tabs and desktop without stealing focus or spawning headless browsers. open source, self-hostable, free, maintainer.
 - [Midscene](https://github.com/web-infra-dev/midscene) - Drive and test interfaces with natural language and vision models. Pick it when you want vision-based UI automation for web and mobile. MIT, self-hostable, free.
 - [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - Lets a model run code and control your computer from a chat interface. Pick it when you want a local agent that can run code on your machine. Apache-2.0, self-hostable, free.
 - [Playwright](https://github.com/microsoft/playwright) - Browser automation library used by many agent tools. Pick it when you need reliable browser control for tests or agents. Apache-2.0, self-hostable, free.
