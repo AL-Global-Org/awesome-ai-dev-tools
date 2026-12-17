@@ -1649,3 +1649,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Enhanciar"
+url = "https://github.com/enhanciar/enhanciar-mcp"
+category = "mcp"
+blurb = "Hosted MCP server for a company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link."
+pick_when = "You want Claude or Cursor to ask what your team already decided and get the thread or PR behind it."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true

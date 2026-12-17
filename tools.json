@@ -403,6 +403,19 @@
     "pick_when": "You want to optimise prompts against a metric instead of editing by hand."
   },
   {
+    "name": "Enhanciar",
+    "url": "https://github.com/enhanciar/enhanciar-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for a company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link.",
+    "pick_when": "You want Claude or Cursor to ask what your team already decided and get the thread or PR behind it."
+  },
+  {
     "name": "exo",
     "url": "https://github.com/exo-explore/exo",
     "category": "local-inference",

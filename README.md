@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**150 tools.** Links last checked on 2026-12-14.
+**151 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -79,6 +79,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
 - [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker's gateway for running and managing MCP servers in containers. Pick it when you want MCP servers isolated in containers. MIT, self-hostable, free.
+- [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) - Hosted MCP server for a company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link. Pick it when you want Claude or Cursor to ask what your team already decided and get the thread or PR behind it. closed source, paid, maintainer.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repositories, issues and pull requests. Pick it when you want an agent to work with GitHub through MCP. MIT, self-hostable, free.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups. Pick it when you want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys. open source, free, maintainer.
