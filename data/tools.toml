@@ -1649,3 +1649,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Supposing"
+url = "https://github.com/simulplatform-ai/supposing"
+category = "evals-and-red-teaming"
+blurb = "Python library and CLI that ranks texts by pairwise LLM-judge comparisons against a rubric, with a confidence interval on every rank."
+pick_when = "You want to compare rerankers, retriever configs or prompts without relevance labels and see where the judge cannot tell them apart."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true

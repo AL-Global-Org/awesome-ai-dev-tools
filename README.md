@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**150 tools.** Links last checked on 2026-12-14.
+**151 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -162,6 +162,7 @@ Measure model and application quality, and test them for weaknesses.
 - [OpenAI Evals](https://github.com/openai/evals) - Framework and registry for evaluating language models. Pick it when you want a ready set of eval patterns to adapt. custom license, free.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Tool for testing prompts and models and red teaming applications from the command line. Pick it when you want repeatable prompt tests that run in CI. MIT, self-hostable, free.
 - [Ragas](https://github.com/vibrantlabsai/ragas) - Metrics and tooling for evaluating retrieval-augmented generation. Pick it when you need to score a RAG pipeline. Apache-2.0, self-hostable, free.
+- [Supposing](https://github.com/simulplatform-ai/supposing) - Python library and CLI that ranks texts by pairwise LLM-judge comparisons against a rubric, with a confidence interval on every rank. Pick it when you want to compare rerankers, retriever configs or prompts without relevance labels and see where the judge cannot tell them apart. open source, self-hostable, freemium, maintainer.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Benchmark of real GitHub issues for testing coding agents. Pick it when you want to measure how well an agent fixes real issues. MIT, self-hostable, free.
 - [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM application experiments. Pick it when you want feedback functions to compare app versions. MIT, self-hostable, free.
 
