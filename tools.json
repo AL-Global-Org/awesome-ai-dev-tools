@@ -1495,6 +1495,19 @@
     "pick_when": "You want routing and fallbacks across providers."
   },
   {
+    "name": "Praxi-Bot",
+    "url": "https://github.com/emreocell/Praxi-Bot",
+    "category": "browser-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local-first, open-source Rust and Tauri agent platform that drives a browser and desktop apps, with permission checks on each action.",
+    "pick_when": "You want a self-hosted desktop agent that uses your browser and computer only as far as you allow."
+  },
+  {
     "name": "Presidio",
     "url": "https://github.com/data-privacy-stack/presidio",
     "category": "guardrails-and-privacy",

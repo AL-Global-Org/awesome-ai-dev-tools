@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**151 tools.** Links last checked on 2026-12-14.
+**153 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -234,6 +234,7 @@ Let a model drive a browser or a computer.
 - [Midscene](https://github.com/web-infra-dev/midscene) - Drive and test interfaces with natural language and vision models. Pick it when you want vision-based UI automation for web and mobile. MIT, self-hostable, free.
 - [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - Lets a model run code and control your computer from a chat interface. Pick it when you want a local agent that can run code on your machine. Apache-2.0, self-hostable, free.
 - [Playwright](https://github.com/microsoft/playwright) - Browser automation library used by many agent tools. Pick it when you need reliable browser control for tests or agents. Apache-2.0, self-hostable, free.
+- [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first, open-source Rust and Tauri agent platform that drives a browser and desktop apps, with permission checks on each action. Pick it when you want a self-hosted desktop agent that uses your browser and computer only as far as you allow. open source, self-hostable, free, maintainer.
 - [Skyvern](https://github.com/Skyvern-AI/skyvern) - Automates browser workflows using vision models. Pick it when you want to automate sites that change often. AGPL-3.0, self-hostable, freemium.
 - [Stagehand](https://github.com/browserbase/stagehand) - Framework that mixes code and natural language for browser automation. Pick it when you want to drive a browser with a mix of code and prompts. MIT, self-hostable, free.
 - [Steel Browser](https://github.com/steel-dev/steel-browser) - Open source browser API built for AI agents. Pick it when you want a self-hosted browser service for agents. Apache-2.0, self-hostable, free.
