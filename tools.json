@@ -533,6 +533,19 @@
     "pick_when": "You use Gemini models and want an agent in the terminal."
   },
   {
+    "name": "GetYouTubeTranscript",
+    "url": "https://getyoutubetranscript.com",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings.",
+    "pick_when": "You need YouTube video transcripts and video search in an agent or RAG pipeline through one API key."
+  },
+  {
     "name": "Giskard",
     "url": "https://github.com/Giskard-AI/giskard-oss",
     "category": "evals-and-red-teaming",
