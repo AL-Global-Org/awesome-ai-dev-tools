@@ -1682,3 +1682,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Vesper"
+url = "https://github.com/Kernel-Hunter/vesper"
+category = "coding-agents"
+blurb = "Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits."
+pick_when = "You want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true

@@ -1924,6 +1924,19 @@
     "pick_when": "You train models with reinforcement learning at scale."
   },
   {
+    "name": "Vesper",
+    "url": "https://github.com/Kernel-Hunter/vesper",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits.",
+    "pick_when": "You want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did."
+  },
+  {
     "name": "vLLM",
     "url": "https://github.com/vllm-project/vllm",
     "category": "local-inference",
