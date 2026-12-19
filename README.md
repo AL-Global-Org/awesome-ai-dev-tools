@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**158 tools.** Links last checked on 2026-12-14.
+**159 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -106,6 +106,7 @@ One interface for many model providers, with routing, keys and budgets.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and Python SDK that calls many model providers through one OpenAI-style API. Pick it when you want one interface, keys and budgets across providers. custom license, self-hostable, free.
 - [LLM](https://github.com/simonw/llm) - Command line tool and Python library for talking to many language models. Pick it when you want to script models from the shell with plugins. Apache-2.0, self-hostable, free.
 - [OpenRouter](https://openrouter.ai) - Hosted API that gives access to many models with one key. Pick it when you want to try many models quickly without separate accounts. closed source, freemium.
+- [Outrun AI](https://outrun.to) - Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription. Pick it when you want one prepaid key for many text, image, video, and speech models without a monthly subscription. closed source, paid, maintainer.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - Open source AI gateway with routing, fallbacks and guardrails. Pick it when you want routing and fallbacks across providers. MIT, self-hostable, free.
 
 ## Local Inference
