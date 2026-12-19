@@ -13,6 +13,19 @@
     "pick_when": "You want an automation tool that can run on your servers."
   },
   {
+    "name": "agentest",
+    "url": "https://github.com/srpadmanabhuni/agentest",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Offline, deterministic pytest plugin and CLI that checks what an AI agent did, from recorded traces, no LLM judge.",
+    "pick_when": "You want to test agent behaviour from recorded traces in CI without paying for an LLM judge."
+  },
+  {
     "name": "AgentOps",
     "url": "https://github.com/AgentOps-AI/agentops",
     "category": "observability",
