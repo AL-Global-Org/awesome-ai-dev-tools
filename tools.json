@@ -117,6 +117,19 @@
     "pick_when": "You want a low-overhead gateway you run yourself."
   },
   {
+    "name": "BlenderAPI",
+    "url": "https://blenderapi.com/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap.",
+    "pick_when": "You want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit."
+  },
+  {
     "name": "Browser Use",
     "url": "https://github.com/browser-use/browser-use",
     "category": "browser-agents",

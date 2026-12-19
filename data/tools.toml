@@ -1649,3 +1649,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "BlenderAPI"
+url = "https://blenderapi.com/mcp"
+category = "mcp"
+blurb = "Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap."
+pick_when = "You want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
