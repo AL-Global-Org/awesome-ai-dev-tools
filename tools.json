@@ -13,6 +13,19 @@
     "pick_when": "You want an automation tool that can run on your servers."
   },
   {
+    "name": "agentest",
+    "url": "https://github.com/srpadmanabhuni/agentest",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Offline, deterministic pytest plugin and CLI that checks what an AI agent did, from recorded traces, no LLM judge.",
+    "pick_when": "You want to test agent behaviour from recorded traces in CI without paying for an LLM judge."
+  },
+  {
     "name": "AgentOps",
     "url": "https://github.com/AgentOps-AI/agentops",
     "category": "observability",
@@ -975,6 +988,19 @@
     "pick_when": "You want a drop-in local replacement for hosted APIs."
   },
   {
+    "name": "Locals",
+    "url": "https://github.com/Generated-Computers/Locals",
+    "category": "local-inference",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MLX server for Apple silicon that runs many coding agents at once, with tool calls that always parse.",
+    "pick_when": "You run several coding agents on one Mac and want them on local models."
+  },
+  {
     "name": "Logfire",
     "url": "https://github.com/pydantic/logfire",
     "category": "observability",
@@ -1482,6 +1508,19 @@
     "pick_when": "You want routing and fallbacks across providers."
   },
   {
+    "name": "Praxi-Bot",
+    "url": "https://github.com/emreocell/Praxi-Bot",
+    "category": "browser-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local-first, open-source Rust and Tauri agent platform that drives a browser and desktop apps, with permission checks on each action.",
+    "pick_when": "You want a self-hosted desktop agent that uses your browser and computer only as far as you allow."
+  },
+  {
     "name": "Presidio",
     "url": "https://github.com/data-privacy-stack/presidio",
     "category": "guardrails-and-privacy",
@@ -1716,6 +1755,19 @@
     "pick_when": "You want a simple agent loop that works with several providers."
   },
   {
+    "name": "Supposing",
+    "url": "https://github.com/simulplatform-ai/supposing",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Python library and CLI that ranks texts by pairwise LLM-judge comparisons against a rubric, with a confidence interval on every rank.",
+    "pick_when": "You want to compare rerankers, retriever configs or prompts without relevance labels and see where the judge cannot tell them apart."
+  },
+  {
     "name": "SWE-agent",
     "url": "https://github.com/SWE-agent/SWE-agent",
     "category": "coding-agents",
@@ -1896,6 +1948,19 @@
     "health": "ok",
     "blurb": "Reinforcement learning library for training large language models.",
     "pick_when": "You train models with reinforcement learning at scale."
+  },
+  {
+    "name": "Vesper",
+    "url": "https://github.com/Kernel-Hunter/vesper",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits.",
+    "pick_when": "You want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did."
   },
   {
     "name": "vLLM",
