@@ -760,6 +760,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Locals"
+url = "https://github.com/Generated-Computers/Locals"
+category = "local-inference"
+blurb = "MLX server for Apple silicon that runs many coding agents at once, with tool calls that always parse."
+pick_when = "You run several coding agents on one Mac and want them on local models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Chroma"
 url = "https://github.com/chroma-core/chroma"
 category = "rag-and-data"

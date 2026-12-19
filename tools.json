@@ -962,6 +962,19 @@
     "pick_when": "You want a drop-in local replacement for hosted APIs."
   },
   {
+    "name": "Locals",
+    "url": "https://github.com/Generated-Computers/Locals",
+    "category": "local-inference",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MLX server for Apple silicon that runs many coding agents at once, with tool calls that always parse.",
+    "pick_when": "You run several coding agents on one Mac and want them on local models."
+  },
+  {
     "name": "Logfire",
     "url": "https://github.com/pydantic/logfire",
     "category": "observability",
