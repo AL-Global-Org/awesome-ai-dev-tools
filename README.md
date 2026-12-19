@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**151 tools.** Links last checked on 2026-12-14.
+**153 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -116,6 +116,7 @@ Run open models on your own machine or servers.
 - [llamafile](https://github.com/mozilla-ai/llamafile) - Packages a model and runtime into one executable file. Pick it when you want to share a model that runs with a single download. custom license, self-hostable, free.
 - [LM Studio](https://lmstudio.ai) - Desktop app for downloading and running open models locally. Pick it when you want a friendly desktop app and accept closed source. closed source, self-hostable, free.
 - [LocalAI](https://github.com/mudler/LocalAI) - Self-hosted, OpenAI-compatible API for text, image and audio models. Pick it when you want a drop-in local replacement for hosted APIs. MIT, self-hostable, free.
+- [Locals](https://github.com/Generated-Computers/Locals) - MLX server for Apple silicon that runs many coding agents at once, with tool calls that always parse. Pick it when you run several coding agents on one Mac and want them on local models. open source, self-hostable, free, maintainer.
 - [mistral.rs](https://github.com/EricLBuehler/mistral.rs) - Fast inference engine written in Rust with an OpenAI-compatible server. Pick it when you want a Rust-based engine for local serving. MIT, self-hostable, free.
 - [MLX](https://github.com/ml-explore/mlx) - Array framework for machine learning on Apple silicon. Pick it when you run and tune models on a Mac. MIT, self-hostable, free.
 - [Ollama](https://github.com/ollama/ollama) - Runs open models locally behind an OpenAI-compatible API. Pick it when you want local models with one command. MIT, self-hostable, free.
@@ -152,6 +153,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 
 Measure model and application quality, and test them for weaknesses.
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin and CLI that checks what an AI agent did, from recorded traces, no LLM judge. Pick it when you want to test agent behaviour from recorded traces in CI without paying for an LLM judge. open source, self-hostable, free, maintainer.
 - [autoevals](https://github.com/braintrustdata/autoevals) - Library of ready-made scorers for model outputs. Pick it when you want quick scorers for factuality, similarity and more. MIT, free.
 - [DeepEval](https://github.com/confident-ai/deepeval) - Python framework for unit testing language model applications. Pick it when you want pytest-style tests for LLM outputs. Apache-2.0, self-hostable, free.
 - [garak](https://github.com/NVIDIA/garak) - Scanner that probes language models for vulnerabilities. Pick it when you want to scan a model for weaknesses before release. Apache-2.0, self-hostable, free.
