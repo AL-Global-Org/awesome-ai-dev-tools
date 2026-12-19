@@ -562,6 +562,17 @@ self_hostable = false
 maintainer = false
 
 [[tool]]
+name = "ai-panel"
+url = "https://github.com/ai-dashboad/ai-panel"
+category = "llm-gateways"
+blurb = "Self-hosted AI API gateway written in Go that exposes OpenAI- and Anthropic-compatible endpoints, with upstream key pooling and failover."
+pick_when = "You want to run your own gateway with key pools, rate limits, and prepaid usage billing."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Bifrost"
 url = "https://github.com/maximhq/bifrost"
 category = "llm-gateways"
