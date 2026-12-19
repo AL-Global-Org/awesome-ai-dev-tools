@@ -760,6 +760,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Locals"
+url = "https://github.com/Generated-Computers/Locals"
+category = "local-inference"
+blurb = "MLX server for Apple silicon that runs many coding agents at once, with tool calls that always parse."
+pick_when = "You run several coding agents on one Mac and want them on local models."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Chroma"
 url = "https://github.com/chroma-core/chroma"
 category = "rag-and-data"
@@ -1648,6 +1659,61 @@ pick_when = "You want an agent to control your signed-in Chrome tabs and desktop
 pricing = "free"
 open_source = true
 self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "agentest"
+url = "https://github.com/srpadmanabhuni/agentest"
+category = "evals-and-red-teaming"
+blurb = "Offline, deterministic pytest plugin and CLI that checks what an AI agent did, from recorded traces, no LLM judge."
+pick_when = "You want to test agent behaviour from recorded traces in CI without paying for an LLM judge."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Praxi-Bot"
+url = "https://github.com/emreocell/Praxi-Bot"
+category = "browser-agents"
+blurb = "Local-first, open-source Rust and Tauri agent platform that drives a browser and desktop apps, with permission checks on each action."
+pick_when = "You want a self-hosted desktop agent that uses your browser and computer only as far as you allow."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Vesper"
+url = "https://github.com/Kernel-Hunter/vesper"
+category = "coding-agents"
+blurb = "Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits."
+pick_when = "You want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Supposing"
+url = "https://github.com/simulplatform-ai/supposing"
+category = "evals-and-red-teaming"
+blurb = "Python library and CLI that ranks texts by pairwise LLM-judge comparisons against a rubric, with a confidence interval on every rank."
+pick_when = "You want to compare rerankers, retriever configs or prompts without relevance labels and see where the judge cannot tell them apart."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "BlenderAPI"
+url = "https://blenderapi.com/mcp"
+category = "mcp"
+blurb = "Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap."
+pick_when = "You want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit."
+pricing = "paid"
+open_source = false
+self_hostable = false
 maintainer = true
 
 [[tool]]
