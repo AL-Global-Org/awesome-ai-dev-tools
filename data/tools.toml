@@ -1737,3 +1737,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Agnost AI"
+url = "https://agnost.ai"
+category = "observability"
+blurb = "Hosted evals platform that judges production agent traces with plain-English checks and runs the evals as a CI check."
+pick_when = "You want evals for a production agent that stay in step with real conversations without writing them by hand."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
