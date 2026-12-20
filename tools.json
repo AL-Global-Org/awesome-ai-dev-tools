@@ -1638,6 +1638,19 @@
     "pick_when": "You want a ready retrieval system for complex documents."
   },
   {
+    "name": "ReMynd MCP",
+    "url": "https://github.com/move37-com/remynd-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd.",
+    "pick_when": "You want your coding agent to look up what you saw on screen earlier while working."
+  },
+  {
     "name": "Rivet",
     "url": "https://github.com/Ironclad/rivet",
     "category": "workflows",

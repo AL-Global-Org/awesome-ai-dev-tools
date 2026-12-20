@@ -1737,3 +1737,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "ReMynd MCP"
+url = "https://github.com/move37-com/remynd-mcp"
+category = "mcp"
+blurb = "MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd."
+pick_when = "You want your coding agent to look up what you saw on screen earlier while working."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
