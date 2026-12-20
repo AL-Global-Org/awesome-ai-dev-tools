@@ -1737,3 +1737,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "ZeroLog Payment Monitor MCP"
+url = "https://payment-monitor.zerolog.ch/"
+category = "mcp"
+blurb = "Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS)."
+pick_when = "You want an agent to check live Swiss or European payment outages from official status feeds without an API key."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
