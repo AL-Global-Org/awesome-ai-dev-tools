@@ -1748,3 +1748,25 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "GetYouTubeTranscript"
+url = "https://getyoutubetranscript.com"
+category = "rag-and-data"
+blurb = "YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings."
+pick_when = "You need YouTube video transcripts and video search in an agent or RAG pipeline through one API key."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Outrun AI"
+url = "https://outrun.to"
+category = "llm-gateways"
+blurb = "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription."
+pick_when = "You want one prepaid key for many text, image, video, and speech models without a monthly subscription."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
