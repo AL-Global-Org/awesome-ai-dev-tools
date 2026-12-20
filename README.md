@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**163 tools.** Links last checked on 2026-12-14.
+**164 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -182,6 +182,7 @@ Measure model and application quality, and test them for weaknesses.
 Tracing, logging and monitoring for LLM applications.
 
 - [AgentOps](https://github.com/AgentOps-AI/agentops) - Observability for agents with session replay and cost tracking. Pick it when you want to replay agent sessions and track cost. MIT, freemium.
+- [Agnost AI](https://agnost.ai) - Hosted evals platform that judges production agent traces with plain-English checks and runs the evals as a CI check. Pick it when you want evals for a production agent that stay in step with real conversations without writing them by hand. closed source, freemium, maintainer.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open source tool for tracing and evaluating LLM applications. Pick it when you want local tracing and evaluation while developing. custom license, self-hostable, free.
 - [Helicone](https://github.com/Helicone/helicone) - Open source platform for logging and monitoring LLM requests. Pick it when you want request logging with a proxy and a dashboard. Apache-2.0, self-hostable, freemium.
 - [Langfuse](https://github.com/langfuse/langfuse) - Open source platform for tracing, prompts and evaluation of LLM apps. Pick it when you want tracing and prompt management you can self-host. custom license, self-hostable, freemium.
