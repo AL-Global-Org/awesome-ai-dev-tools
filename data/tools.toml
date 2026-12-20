@@ -1618,6 +1618,17 @@ self_hostable = false
 maintainer = false
 
 [[tool]]
+name = "YouTube Transcript Scraper (Apify)"
+url = "https://apify.com/johnvc/YoutubeTranscripts"
+category = "rag-and-data"
+blurb = "Returns the transcript of a YouTube video or Short as timestamped and plain text, with language choice."
+pick_when = "You want video transcripts as text for retrieval, summaries or RAG pipelines."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Orkas"
 url = "https://github.com/Orkas-AI/Orkas"
 category = "coding-agents"
