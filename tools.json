@@ -2106,6 +2106,19 @@
     "pick_when": "You want code-first workflows with a UI."
   },
   {
+    "name": "YouTube Transcript Scraper (Apify)",
+    "url": "https://apify.com/johnvc/YoutubeTranscripts",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Returns the transcript of a YouTube video or Short as timestamped and plain text, with language choice.",
+    "pick_when": "You want video transcripts as text for retrieval, summaries or RAG pipelines."
+  },
+  {
     "name": "Zed",
     "url": "https://github.com/zed-industries/zed",
     "category": "coding-agents",
