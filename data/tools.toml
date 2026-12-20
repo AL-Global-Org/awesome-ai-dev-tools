@@ -562,6 +562,17 @@ self_hostable = false
 maintainer = false
 
 [[tool]]
+name = "ai-panel"
+url = "https://github.com/ai-dashboad/ai-panel"
+category = "llm-gateways"
+blurb = "Self-hosted AI API gateway written in Go that exposes OpenAI- and Anthropic-compatible endpoints, with upstream key pooling and failover."
+pick_when = "You want to run your own gateway with key pools, rate limits, and prepaid usage billing."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Bifrost"
 url = "https://github.com/maximhq/bifrost"
 category = "llm-gateways"
@@ -1736,6 +1747,39 @@ pick_when = "You want Claude or Cursor to ask what your team already decided and
 pricing = "paid"
 open_source = false
 self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "GetYouTubeTranscript"
+url = "https://getyoutubetranscript.com"
+category = "rag-and-data"
+blurb = "YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings."
+pick_when = "You need YouTube video transcripts and video search in an agent or RAG pipeline through one API key."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Outrun AI"
+url = "https://outrun.to"
+category = "llm-gateways"
+blurb = "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription."
+pick_when = "You want one prepaid key for many text, image, video, and speech models without a monthly subscription."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "ReMynd MCP"
+url = "https://github.com/move37-com/remynd-mcp"
+category = "mcp"
+blurb = "MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd."
+pick_when = "You want your coding agent to look up what you saw on screen earlier while working."
+pricing = "free"
+open_source = true
+self_hostable = true
 maintainer = true
 
 [[tool]]
