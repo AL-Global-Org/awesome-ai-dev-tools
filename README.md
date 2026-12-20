@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**158 tools.** Links last checked on 2026-12-14.
+**159 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -138,6 +138,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [Docling](https://github.com/docling-project/docling) - Converts PDFs and other documents into structured text for retrieval. Pick it when you need accurate parsing of PDFs with tables and layout. MIT, self-hostable, free.
 - [FAISS](https://github.com/facebookresearch/faiss) - Library for efficient similarity search over dense vectors. Pick it when you want a fast in-process index without a server. MIT, self-hostable, free.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) - Turns websites into clean Markdown and structured data for models. Pick it when you need to crawl sites to feed a model. AGPL-3.0, self-hostable, freemium.
+- [GetYouTubeTranscript](https://getyoutubetranscript.com) - YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings. Pick it when you need YouTube video transcripts and video search in an agent or RAG pipeline through one API key. closed source, freemium, maintainer.
 - [LanceDB](https://github.com/lancedb/lancedb) - Embedded vector database built on the Lance data format. Pick it when you want an embedded store that works on local files. Apache-2.0, self-hostable, free.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Graph-based retrieval-augmented generation that is simple and fast. Pick it when you want retrieval that uses a knowledge graph. MIT, self-hostable, free.
 - [Marker](https://github.com/datalab-to/marker) - Converts PDFs and images to Markdown or JSON with good layout handling. Pick it when you want high-quality PDF to Markdown conversion. Apache-2.0, self-hostable, free.
