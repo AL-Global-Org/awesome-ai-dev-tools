@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**164 tools.** Links last checked on 2026-12-14.
+**165 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -157,6 +157,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database for search and language model workflows. Pick it when you want search, embeddings and pipelines in one library. Apache-2.0, self-hostable, free.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured) - Library for turning many document types into clean text elements. Pick it when you ingest many file formats for retrieval. Apache-2.0, self-hostable, free.
 - [Weaviate](https://github.com/weaviate/weaviate) - Vector database with hybrid search and built-in modules. Pick it when you want hybrid keyword and vector search in one system. custom license, self-hostable, free.
+- [YouTube Transcript Scraper (Apify)](https://apify.com/johnvc/YoutubeTranscripts) - Returns the transcript of a YouTube video or Short as timestamped and plain text, with language choice. Pick it when you want video transcripts as text for retrieval, summaries or RAG pipelines. closed source, freemium, maintainer.
 
 ## Evals and Red Teaming
 
