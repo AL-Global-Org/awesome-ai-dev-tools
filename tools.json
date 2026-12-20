@@ -1482,6 +1482,19 @@
     "pick_when": "You need output that always matches a format."
   },
   {
+    "name": "Outrun AI",
+    "url": "https://outrun.to",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.",
+    "pick_when": "You want one prepaid key for many text, image, video, and speech models without a monthly subscription."
+  },
+  {
     "name": "PEFT",
     "url": "https://github.com/huggingface/peft",
     "category": "fine-tuning",
