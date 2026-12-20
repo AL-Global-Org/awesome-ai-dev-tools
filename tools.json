@@ -78,6 +78,19 @@
     "pick_when": "You want evals for a production agent that stay in step with real conversations without writing them by hand."
   },
   {
+    "name": "ai-panel",
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Self-hosted AI API gateway written in Go that exposes OpenAI- and Anthropic-compatible endpoints, with upstream key pooling and failover.",
+    "pick_when": "You want to run your own gateway with key pools, rate limits, and prepaid usage billing."
+  },
+  {
     "name": "Aider",
     "url": "https://github.com/Aider-AI/aider",
     "category": "coding-agents",
@@ -544,6 +557,19 @@
     "health": "ok",
     "blurb": "Google's open source terminal agent for Gemini models.",
     "pick_when": "You use Gemini models and want an agent in the terminal."
+  },
+  {
+    "name": "GetYouTubeTranscript",
+    "url": "https://getyoutubetranscript.com",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings.",
+    "pick_when": "You need YouTube video transcripts and video search in an agent or RAG pipeline through one API key."
   },
   {
     "name": "Giskard",
@@ -1482,6 +1508,19 @@
     "pick_when": "You need output that always matches a format."
   },
   {
+    "name": "Outrun AI",
+    "url": "https://outrun.to",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Prepaid OpenAI-compatible AI API for 117 text, image, video, and speech models, pay as you go with no monthly subscription.",
+    "pick_when": "You want one prepaid key for many text, image, video, and speech models without a monthly subscription."
+  },
+  {
     "name": "PEFT",
     "url": "https://github.com/huggingface/peft",
     "category": "fine-tuning",
@@ -1649,6 +1688,19 @@
     "health": "ok",
     "blurb": "Open source retrieval engine with deep document understanding.",
     "pick_when": "You want a ready retrieval system for complex documents."
+  },
+  {
+    "name": "ReMynd MCP",
+    "url": "https://github.com/move37-com/remynd-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd.",
+    "pick_when": "You want your coding agent to look up what you saw on screen earlier while working."
   },
   {
     "name": "Rivet",
@@ -2065,5 +2117,18 @@
     "health": "ok",
     "blurb": "Fast code editor with built-in AI assistant and agent features.",
     "pick_when": "You want a native, fast editor with AI built in."
+  },
+  {
+    "name": "ZeroLog Payment Monitor MCP",
+    "url": "https://payment-monitor.zerolog.ch/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS).",
+    "pick_when": "You want an agent to check live Swiss or European payment outages from official status feeds without an API key."
   }
 ]
