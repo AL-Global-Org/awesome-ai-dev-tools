@@ -65,6 +65,19 @@
     "pick_when": "You want a batteries-included Python agent framework."
   },
   {
+    "name": "ai-panel",
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Self-hosted AI API gateway written in Go that exposes OpenAI- and Anthropic-compatible endpoints, with upstream key pooling and failover.",
+    "pick_when": "You want to run your own gateway with key pools, rate limits, and prepaid usage billing."
+  },
+  {
     "name": "Aider",
     "url": "https://github.com/Aider-AI/aider",
     "category": "coding-agents",
