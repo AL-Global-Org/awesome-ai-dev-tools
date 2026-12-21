@@ -2002,6 +2002,19 @@
     "pick_when": "You want the common base for working with open models."
   },
   {
+    "name": "traxy MCP",
+    "url": "https://github.com/traxy-ai/traxy-plugin",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OAuth MCP server and agent plugin for traxy, an AI GTM engine for B2B prospecting, lead discovery and outbound.",
+    "pick_when": "You want your AI agent to find qualified B2B leads, manage ICP scoring, and run LinkedIn and email outbound via MCP."
+  },
+  {
     "name": "TRL",
     "url": "https://github.com/huggingface/trl",
     "category": "fine-tuning",
