@@ -819,6 +819,19 @@
     "pick_when": "You want a simple local runner with a built-in interface."
   },
   {
+    "name": "Kunavo",
+    "url": "https://kunavo.com/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints.",
+    "pick_when": "You use both the OpenAI and Anthropic SDKs and want to share one prepaid balance."
+  },
+  {
     "name": "LanceDB",
     "url": "https://github.com/lancedb/lancedb",
     "category": "rag-and-data",

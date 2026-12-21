@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**165 tools.** Links last checked on 2026-12-14.
+**166 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -106,6 +106,7 @@ One interface for many model providers, with routing, keys and budgets.
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway written in Go that exposes OpenAI- and Anthropic-compatible endpoints, with upstream key pooling and failover. Pick it when you want to run your own gateway with key pools, rate limits, and prepaid usage billing. open source, self-hostable, free, maintainer.
 - [Bifrost](https://github.com/maximhq/bifrost) - Fast gateway written in Go that unifies access to many model providers. Pick it when you want a low-overhead gateway you run yourself. Apache-2.0, self-hostable, free.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Hosted gateway that adds caching, rate limits and analytics to model calls. Pick it when you already use Cloudflare and want caching and analytics. closed source, freemium.
+- [Kunavo](https://kunavo.com/) - Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints. Pick it when you use both the OpenAI and Anthropic SDKs and want to share one prepaid balance. closed source, paid, maintainer.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and Python SDK that calls many model providers through one OpenAI-style API. Pick it when you want one interface, keys and budgets across providers. custom license, self-hostable, free.
 - [LLM](https://github.com/simonw/llm) - Command line tool and Python library for talking to many language models. Pick it when you want to script models from the shell with plugins. Apache-2.0, self-hostable, free.
 - [OpenRouter](https://openrouter.ai) - Hosted API that gives access to many models with one key. Pick it when you want to try many models quickly without separate accounts. closed source, freemium.

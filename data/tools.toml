@@ -1814,3 +1814,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Kunavo"
+url = "https://kunavo.com/"
+category = "llm-gateways"
+blurb = "Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints."
+pick_when = "You use both the OpenAI and Anthropic SDKs and want to share one prepaid balance."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
