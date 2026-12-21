@@ -1880,3 +1880,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Movoa"
+url = "https://movoa.ai/"
+category = "mcp"
+blurb = "Hosted Streamable HTTP MCP server for generating AI video clips with synchronized native sound, backed by MIT Python and Node MCP SDKs."
+pick_when = "You want coding agents to trigger AI video generation with native audio over Streamable HTTP MCP instead of custom job-polling scripts."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true

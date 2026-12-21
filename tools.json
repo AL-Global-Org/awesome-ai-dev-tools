@@ -1365,6 +1365,19 @@
     "pick_when": "You tune models on a Mac."
   },
   {
+    "name": "Movoa",
+    "url": "https://movoa.ai/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server for generating AI video clips with synchronized native sound, backed by MIT Python and Node MCP SDKs.",
+    "pick_when": "You want coding agents to trigger AI video generation with native audio over Streamable HTTP MCP instead of custom job-polling scripts."
+  },
+  {
     "name": "n8n",
     "url": "https://github.com/n8n-io/n8n",
     "category": "workflows",
