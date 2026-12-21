@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**165 tools.** Links last checked on 2026-12-14.
+**166 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -190,6 +190,7 @@ Tracing, logging and monitoring for LLM applications.
 - [LangSmith](https://smith.langchain.com) - LangChain's hosted platform for tracing, evals and prompt management. Pick it when you use LangChain or LangGraph and accept a hosted service. closed source, freemium.
 - [Logfire](https://github.com/pydantic/logfire) - Pydantic's observability platform with OpenTelemetry and LLM tracing. Pick it when you want one tool for app and LLM traces in Python. MIT, freemium.
 - [MLflow](https://github.com/mlflow/mlflow) - Platform for experiment tracking, model registry and LLM tracing. Pick it when you already use MLflow and want LLM tracing in it. Apache-2.0, self-hostable, free.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Apache-2.0 CLI for locally verifying signatures and integrity of AI evidence archives. Pick it when you need to check an exported NeoMundi evidence archive independently of the originating service. open source, self-hostable, free, maintainer.
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native monitoring for LLMs, vector databases and GPUs. Pick it when you want monitoring that includes GPU and vector database metrics. Apache-2.0, self-hostable, free.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation for LLM applications. Pick it when you want LLM traces in your existing OpenTelemetry stack. Apache-2.0, self-hostable, free.
 - [Opik](https://github.com/comet-ml/opik) - Open source platform for tracing and evaluating LLM applications. Pick it when you want tracing and evals from the Comet team. Apache-2.0, self-hostable, free.
