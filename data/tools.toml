@@ -1321,6 +1321,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Mario Radar"
+url = "https://github.com/SimplibotAI/mario-plugin"
+category = "guardrails-and-privacy"
+blurb = "Plugin and MCP server that alert a coding agent to breaches and flaws in the services and packages a project uses."
+pick_when = "You want your coding agent to hear about a vendor breach and act on it."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Unsloth"
 url = "https://github.com/unslothai/unsloth"
 category = "fine-tuning"
