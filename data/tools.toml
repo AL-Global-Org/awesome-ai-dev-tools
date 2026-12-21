@@ -1816,6 +1816,39 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "Kunavo"
+url = "https://kunavo.com/"
+category = "llm-gateways"
+blurb = "Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints."
+pick_when = "You use both the OpenAI and Anthropic SDKs and want to share one prepaid balance."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Offhand MCP"
+url = "https://offhandapp.com/mcp"
+category = "mcp"
+blurb = "Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex."
+pick_when = "You want the coding agents you already use to hand work to each other and report back through one hosted MCP server."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Ace Data Cloud"
+url = "https://platform.acedata.cloud/"
+category = "llm-gateways"
+blurb = "Hosted API for calling chat models from multiple providers through an OpenAI-compatible endpoint."
+pick_when = "You want model-specific pricing and paid usage records with a shared chat API."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "NeoMundi Evidence Verify"
 url = "https://github.com/neomundi-io/neomundi-evidence-gateway"
 category = "observability"
