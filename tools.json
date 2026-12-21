@@ -1352,6 +1352,19 @@
     "pick_when": "You want to constrain what a chat application may discuss."
   },
   {
+    "name": "Offhand MCP",
+    "url": "https://offhandapp.com/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex.",
+    "pick_when": "You want the coding agents you already use to hand work to each other and report back through one hosted MCP server."
+  },
+  {
     "name": "Ollama",
     "url": "https://github.com/ollama/ollama",
     "category": "local-inference",
