@@ -1858,3 +1858,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Heli"
+url = "https://getheli.ru/"
+category = "llm-gateways"
+blurb = "Hosted OpenAI-compatible API for more than 450 models, usable from Russia without a VPN, plus free models at getheli.ru/free."
+pick_when = "You want one OpenAI-compatible key billed in rubles, usable from Russia without a VPN, with free models for tests and prototypes."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
