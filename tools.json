@@ -13,6 +13,19 @@
     "pick_when": "You want coding agents to query live site traffic, AI bot visits, SEO queries, and revenue via OAuth 2.1 or an API key."
   },
   {
+    "name": "Ace Data Cloud",
+    "url": "https://platform.acedata.cloud/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted API for calling chat models from multiple providers through an OpenAI-compatible endpoint.",
+    "pick_when": "You want model-specific pricing and paid usage records with a shared chat API."
+  },
+  {
     "name": "Activepieces",
     "url": "https://github.com/activepieces/activepieces",
     "category": "workflows",
@@ -715,6 +728,19 @@
     "pick_when": "You want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys."
   },
   {
+    "name": "Heli",
+    "url": "https://getheli.ru/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OpenAI-compatible API for more than 450 models, usable from Russia without a VPN, plus free models at getheli.ru/free.",
+    "pick_when": "You want one OpenAI-compatible key billed in rubles, usable from Russia without a VPN, with free models for tests and prototypes."
+  },
+  {
     "name": "Helicone",
     "url": "https://github.com/Helicone/helicone",
     "category": "observability",
@@ -817,6 +843,19 @@
     "health": "ok",
     "blurb": "Single-file llama.cpp distribution with a web interface.",
     "pick_when": "You want a simple local runner with a built-in interface."
+  },
+  {
+    "name": "Kunavo",
+    "url": "https://kunavo.com/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints.",
+    "pick_when": "You use both the OpenAI and Anthropic SDKs and want to share one prepaid balance."
   },
   {
     "name": "LanceDB",
@@ -1363,6 +1402,32 @@
     "health": "ok",
     "blurb": "NVIDIA toolkit for adding programmable rules to conversational systems.",
     "pick_when": "You want to constrain what a chat application may discuss."
+  },
+  {
+    "name": "NeoMundi Evidence Verify",
+    "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Apache-2.0 CLI for locally verifying signatures and integrity of AI evidence archives.",
+    "pick_when": "You need to check an exported NeoMundi evidence archive independently of the originating service."
+  },
+  {
+    "name": "Offhand MCP",
+    "url": "https://offhandapp.com/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex.",
+    "pick_when": "You want the coding agents you already use to hand work to each other and report back through one hosted MCP server."
   },
   {
     "name": "Ollama",
@@ -1948,6 +2013,19 @@
     "health": "ok",
     "blurb": "The standard library of open model architectures and training tools.",
     "pick_when": "You want the common base for working with open models."
+  },
+  {
+    "name": "traxy MCP",
+    "url": "https://github.com/traxy-ai/traxy-plugin",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OAuth MCP server and agent plugin for traxy, an AI GTM engine for B2B prospecting, lead discovery and outbound.",
+    "pick_when": "You want your AI agent to find qualified B2B leads, manage ICP scoring, and run LinkedIn and email outbound via MCP."
   },
   {
     "name": "TRL",
