@@ -20,7 +20,7 @@
     "open_source": false,
     "self_hostable": false,
     "pricing": "paid",
-    "maintainer": false,
+    "maintainer": true,
     "health": "unchecked",
     "blurb": "Hosted API for calling chat models from multiple providers through an OpenAI-compatible endpoint.",
     "pick_when": "You want model-specific pricing and paid usage records with a shared chat API."
@@ -832,6 +832,19 @@
     "pick_when": "You want a simple local runner with a built-in interface."
   },
   {
+    "name": "Kunavo",
+    "url": "https://kunavo.com/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Prepaid gateway for GPT and Claude with OpenAI Chat Completions and Anthropic Messages endpoints.",
+    "pick_when": "You use both the OpenAI and Anthropic SDKs and want to share one prepaid balance."
+  },
+  {
     "name": "LanceDB",
     "url": "https://github.com/lancedb/lancedb",
     "category": "rag-and-data",
@@ -1363,6 +1376,19 @@
     "health": "ok",
     "blurb": "NVIDIA toolkit for adding programmable rules to conversational systems.",
     "pick_when": "You want to constrain what a chat application may discuss."
+  },
+  {
+    "name": "Offhand MCP",
+    "url": "https://offhandapp.com/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex.",
+    "pick_when": "You want the coding agents you already use to hand work to each other and report back through one hosted MCP server."
   },
   {
     "name": "Ollama",
