@@ -1378,6 +1378,19 @@
     "pick_when": "You want to constrain what a chat application may discuss."
   },
   {
+    "name": "NeoMundi Evidence Verify",
+    "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Apache-2.0 CLI for locally verifying signatures and integrity of AI evidence archives.",
+    "pick_when": "You need to check an exported NeoMundi evidence archive independently of the originating service."
+  },
+  {
     "name": "Offhand MCP",
     "url": "https://offhandapp.com/mcp",
     "category": "mcp",

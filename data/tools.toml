@@ -1847,3 +1847,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "NeoMundi Evidence Verify"
+url = "https://github.com/neomundi-io/neomundi-evidence-gateway"
+category = "observability"
+blurb = "Apache-2.0 CLI for locally verifying signatures and integrity of AI evidence archives."
+pick_when = "You need to check an exported NeoMundi evidence archive independently of the originating service."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
