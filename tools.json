@@ -13,6 +13,19 @@
     "pick_when": "You want coding agents to query live site traffic, AI bot visits, SEO queries, and revenue via OAuth 2.1 or an API key."
   },
   {
+    "name": "Ace Data Cloud",
+    "url": "https://platform.acedata.cloud/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": false,
+    "health": "unchecked",
+    "blurb": "Hosted API for calling chat models from multiple providers through an OpenAI-compatible endpoint.",
+    "pick_when": "You want model-specific pricing and paid usage records with a shared chat API."
+  },
+  {
     "name": "Activepieces",
     "url": "https://github.com/activepieces/activepieces",
     "category": "workflows",

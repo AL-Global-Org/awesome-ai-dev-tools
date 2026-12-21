@@ -551,6 +551,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Ace Data Cloud"
+url = "https://platform.acedata.cloud/"
+category = "llm-gateways"
+blurb = "Hosted API for calling chat models from multiple providers through an OpenAI-compatible endpoint."
+pick_when = "You want model-specific pricing and paid usage records with a shared chat API."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = false
+
+[[tool]]
 name = "OpenRouter"
 url = "https://openrouter.ai"
 category = "llm-gateways"
