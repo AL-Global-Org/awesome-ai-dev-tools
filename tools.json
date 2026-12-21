@@ -728,6 +728,19 @@
     "pick_when": "You want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys."
   },
   {
+    "name": "Heli",
+    "url": "https://getheli.ru/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OpenAI-compatible API for more than 450 models, usable from Russia without a VPN, plus free models at getheli.ru/free.",
+    "pick_when": "You want one OpenAI-compatible key billed in rubles, usable from Russia without a VPN, with free models for tests and prototypes."
+  },
+  {
     "name": "Helicone",
     "url": "https://github.com/Helicone/helicone",
     "category": "observability",
