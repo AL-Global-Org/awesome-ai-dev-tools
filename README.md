@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**176 tools.** Links last checked on 2026-12-14.
+**179 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -43,6 +43,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [Kilo Code](https://github.com/Kilo-Org/kilocode) - Open source coding agent for VS Code with multiple modes and model providers. Pick it when you want a VS Code agent with an open source codebase. MIT, self-hostable, free.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for software engineering agents that work inside a sandbox. Pick it when you want an agent that takes on whole tasks and runs code safely. MIT, self-hostable, free.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop app that coordinates coding agents such as Claude Code, Codex and OpenCode alongside its own agents. Pick it when you want several agents working on one project from a single desktop app. open source, freemium.
+- [PzzaCode](https://github.com/pzzaworks/pzza-code) - Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review. Pick it when you run several coding agents at once on a Mac and want them to keep running when the app closes. open source, self-hostable, free, maintainer.
 - [Superagent](https://github.com/pungme/superagent-desktop) - Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive. Pick it when you want one chat to split a job across several coding agents on macOS, or on Windows in beta. open source, free, maintainer.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that fixes issues in GitHub repositories and is used on SWE-bench. Pick it when you want to study or reproduce an issue-fixing agent. MIT, self-hostable, free.
 - [Vesper](https://github.com/Kernel-Hunter/vesper) - Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits. Pick it when you want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did. open source, self-hostable, free, maintainer.
@@ -53,6 +54,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 Libraries for building agents, calling models and getting structured output.
 
 - [Agno](https://github.com/agno-agi/agno) - Python framework for agents with memory, knowledge and tools. Pick it when you want a batteries-included Python agent framework. Apache-2.0, self-hostable, free.
+- [Astreus](https://github.com/astreus-ai/astreus) - TypeScript framework for agents with sub-agent delegation, persistent memory, graph workflows and MCP tools. Pick it when you build agents in TypeScript and want memory and delegation backed by SQLite or PostgreSQL. open source, self-hostable, free, maintainer.
 - [BAML](https://github.com/BoundaryML/baml) - Language for defining prompts as typed functions with generated clients. Pick it when you want prompts as typed functions in several languages. Apache-2.0, self-hostable, free.
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Python SDK for building agents on the same engine as Claude Code. Pick it when you want to build on Claude Code's agent loop in your own program. MIT, free.
 - [CrewAI](https://github.com/crewAIInc/crewAI) - Framework for teams of role-based agents that work together. Pick it when you want to model a task as several cooperating agents. MIT, self-hostable, free.
@@ -151,6 +153,7 @@ Vector search, document parsing, crawling and memory for retrieval.
 - [Docling](https://github.com/docling-project/docling) - Converts PDFs and other documents into structured text for retrieval. Pick it when you need accurate parsing of PDFs with tables and layout. MIT, self-hostable, free.
 - [FAISS](https://github.com/facebookresearch/faiss) - Library for efficient similarity search over dense vectors. Pick it when you want a fast in-process index without a server. MIT, self-hostable, free.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) - Turns websites into clean Markdown and structured data for models. Pick it when you need to crawl sites to feed a model. AGPL-3.0, self-hostable, freemium.
+- [Forgetless](https://github.com/pzzaworks/forgetless) - Rust library, HTTP server and MCP server that ranks and chunks files, PDFs and code to fit a token budget. Pick it when you need to fit large documents into a fixed context budget without calling a hosted API. open source, self-hostable, free, maintainer.
 - [GetYouTubeTranscript](https://getyoutubetranscript.com) - YouTube transcript API and hosted MCP server: timestamped captions in any available language, plus YouTube search and channel listings. Pick it when you need YouTube video transcripts and video search in an agent or RAG pipeline through one API key. closed source, freemium, maintainer.
 - [LanceDB](https://github.com/lancedb/lancedb) - Embedded vector database built on the Lance data format. Pick it when you want an embedded store that works on local files. Apache-2.0, self-hostable, free.
 - [LightRAG](https://github.com/HKUDS/LightRAG) - Graph-based retrieval-augmented generation that is simple and fast. Pick it when you want retrieval that uses a knowledge graph. MIT, self-hostable, free.
