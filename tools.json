@@ -351,6 +351,19 @@
     "pick_when": "You want chat and autocomplete in your editor with your own models."
   },
   {
+    "name": "CorpusIQ",
+    "url": "https://corpusiq.io",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial.",
+    "pick_when": "You want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number."
+  },
+  {
     "name": "Crawl4AI",
     "url": "https://github.com/unclecode/crawl4ai",
     "category": "rag-and-data",
