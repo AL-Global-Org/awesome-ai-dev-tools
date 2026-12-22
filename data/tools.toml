@@ -1935,3 +1935,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "AI Fusion One"
+url = "https://theaiworldnetwork.com"
+category = "mcp"
+blurb = "Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data."
+pick_when = "You want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true

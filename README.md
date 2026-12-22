@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**176 tools.** Links last checked on 2026-12-14.
+**177 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -82,6 +82,7 @@ Libraries for building agents, calling models and getting structured output.
 Servers, SDKs and tools for the Model Context Protocol (MCP).
 
 - [A7s Analytics](https://a7s.ai/docs/mcp) - Hosted Remote MCP server for web analytics, AI crawler tracking, Search Console SEO, and revenue attribution over Streamable HTTP. Pick it when you want coding agents to query live site traffic, AI bot visits, SEO queries, and revenue via OAuth 2.1 or an API key. closed source, freemium, maintainer.
+- [AI Fusion One](https://theaiworldnetwork.com) - Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data. Pick it when you want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint. closed source, freemium, maintainer.
 - [BlenderAPI](https://blenderapi.com/mcp) - Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap. Pick it when you want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit. closed source, paid, maintainer.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
 - [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.
