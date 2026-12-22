@@ -1144,6 +1144,19 @@
     "pick_when": "You want coding or creative agents to generate or edit video, image, and audio assets over Remote MCP."
   },
   {
+    "name": "Mario Radar",
+    "url": "https://github.com/SimplibotAI/mario-plugin",
+    "category": "guardrails-and-privacy",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Plugin and MCP server that alert a coding agent to breaches and flaws in the services and packages a project uses.",
+    "pick_when": "You want your coding agent to hear about a vendor breach and act on it."
+  },
+  {
     "name": "Marker",
     "url": "https://github.com/datalab-to/marker",
     "category": "rag-and-data",
