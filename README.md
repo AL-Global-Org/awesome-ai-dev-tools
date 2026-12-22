@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**175 tools.** Links last checked on 2026-12-14.
+**176 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -98,6 +98,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Reference collection of Model Context Protocol servers. Pick it when you want working examples of MCP servers to learn from or run. custom license, self-hostable, free.
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - Official TypeScript SDK for building MCP servers and clients. Pick it when you build MCP servers or clients in TypeScript. custom license, self-hostable, free.
 - [Movoa](https://movoa.ai/) - Hosted Streamable HTTP MCP server for generating AI video clips with synchronized native sound, backed by MIT Python and Node MCP SDKs. Pick it when you want coding agents to trigger AI video generation with native audio over Streamable HTTP MCP instead of custom job-polling scripts. closed source, freemium, maintainer.
+- [NENE Video Claude Motion MCP](https://nene.video/claude-motion) - Hosted Streamable HTTP MCP server with an MIT stdio bridge for code-rendered motion graphics and WebM video exports. Pick it when you want coding agents to render launch reels and data charts as video without installing Chromium or FFmpeg. closed source, freemium, maintainer.
 - [Offhand MCP](https://offhandapp.com/mcp) - Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex. Pick it when you want the coding agents you already use to hand work to each other and report back through one hosted MCP server. closed source, free, maintainer.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Pick it when you want your coding agent to look up what you saw on screen earlier while working. open source, self-hostable, free, maintainer.
