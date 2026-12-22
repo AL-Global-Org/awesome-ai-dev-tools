@@ -1430,6 +1430,19 @@
     "pick_when": "You want to constrain what a chat application may discuss."
   },
   {
+    "name": "NENE Video Claude Motion MCP",
+    "url": "https://nene.video/claude-motion",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted Streamable HTTP MCP server with an MIT stdio bridge for code-rendered motion graphics and WebM video exports.",
+    "pick_when": "You want coding agents to render launch reels and data charts as video without installing Chromium or FFmpeg."
+  },
+  {
     "name": "NeoMundi Evidence Verify",
     "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
     "category": "observability",
