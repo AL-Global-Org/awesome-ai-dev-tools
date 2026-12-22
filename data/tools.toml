@@ -1924,3 +1924,14 @@ pricing = "free"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "NENE Video Claude Motion MCP"
+url = "https://nene.video/claude-motion"
+category = "mcp"
+blurb = "Hosted Streamable HTTP MCP server with an MIT stdio bridge for code-rendered motion graphics and WebM video exports."
+pick_when = "You want coding agents to render launch reels and data charts as video without installing Chromium or FFmpeg."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
