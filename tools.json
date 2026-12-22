@@ -542,8 +542,8 @@
     "pricing": "freemium",
     "maintainer": false,
     "health": "ok",
-    "blurb": "Turns websites into clean Markdown and structured data for models.",
-    "pick_when": "You need to crawl sites to feed a model."
+    "blurb": "Web data API, CLI, and MCP for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor, turning sites into Markdown or JSON.",
+    "pick_when": "You want live web data and browser automation alongside data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer)."
   },
   {
     "name": "garak",
