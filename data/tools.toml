@@ -1935,3 +1935,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "ALL AI FORMS"
+url = "https://allaiforms.com"
+category = "mcp"
+blurb = "Hosted remote MCP server and free read-only API for 7,727 blank U.S. government and court forms, templates and guides."
+pick_when = "You want an agent to find the right blank U.S. form or template and its official source."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
