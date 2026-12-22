@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**173 tools.** Links last checked on 2026-12-14.
+**175 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -61,6 +61,7 @@ Libraries for building agents, calling models and getting structured output.
 - [Guidance](https://github.com/guidance-ai/guidance) - Library for controlling model output with templates and constraints. Pick it when you want to interleave generation with code and constraints. MIT, self-hostable, free.
 - [Haystack](https://github.com/deepset-ai/haystack) - Framework for building search and question answering pipelines. Pick it when you build retrieval and search pipelines with clear components. Apache-2.0, self-hostable, free.
 - [Instructor](https://github.com/567-labs/instructor) - Library for getting validated structured output from language models. Pick it when you want typed, validated JSON from a model with retries. MIT, self-hostable, free.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) - Open source autonomous agent for the terminal with a two-agent mode for general tasks and a code mode with LSP integration. Pick it when you want a terminal agent that works with any OpenAI-compatible model provider. open source, self-hostable, free.
 - [LangChain](https://github.com/langchain-ai/langchain) - Framework of components for building LLM applications and agents. Pick it when you want a large set of integrations and building blocks. MIT, self-hostable, free.
 - [LangGraph](https://github.com/langchain-ai/langgraph) - Library for building stateful, multi-step agents as graphs. Pick it when you need control over loops, branches and state in an agent. MIT, self-hostable, free.
 - [Letta](https://github.com/letta-ai/letta) - Platform for agents with long-term, self-editing memory. Pick it when you want agents that keep and manage memory across sessions. Apache-2.0, self-hostable, free.
@@ -210,6 +211,7 @@ Validate inputs and outputs, find secrets and protect personal data.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Scans repositories for hard-coded secrets. Pick it when you want to stop secrets from reaching your repository. MIT, self-hostable, free.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Framework for validating and correcting model inputs and outputs. Pick it when you want validators on model output with automatic retries. Apache-2.0, self-hostable, free.
 - [Invariant](https://github.com/invariantlabs-ai/invariant) - Rule-based guardrails and analysis for agent traces and tool use. Pick it when you want to enforce rules on what an agent may do. Apache-2.0, self-hostable, free.
+- [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - Plugin and MCP server that alert a coding agent to breaches and flaws in the services and packages a project uses. Pick it when you want your coding agent to hear about a vendor breach and act on it. open source, freemium, maintainer.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA toolkit for adding programmable rules to conversational systems. Pick it when you want to constrain what a chat application may discuss. custom license, self-hostable, free.
 - [Presidio](https://github.com/data-privacy-stack/presidio) - Detects and anonymises personal data in text and images. Pick it when you must find and mask personal data before it leaves your system. MIT, self-hostable, free.
 - [PurpleLlama](https://github.com/meta-llama/PurpleLlama) - Meta's collection of trust and safety tools and benchmarks for LLMs. Pick it when you want safety classifiers and security benchmarks for open models. custom license, self-hostable, free.
