@@ -819,6 +819,19 @@
     "pick_when": "You want an open source desktop chat app for local models."
   },
   {
+    "name": "Jiva",
+    "url": "https://github.com/KarmaloopAI/Jiva",
+    "category": "agent-frameworks",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": false,
+    "health": "unchecked",
+    "blurb": "Open source autonomous agent for the terminal with a two-agent mode for general tasks and a code mode with LSP integration.",
+    "pick_when": "You want a terminal agent that works with any OpenAI-compatible model provider."
+  },
+  {
     "name": "Kilo Code",
     "url": "https://github.com/Kilo-Org/kilocode",
     "category": "coding-agents",
@@ -1129,6 +1142,19 @@
     "health": "unchecked",
     "blurb": "Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API.",
     "pick_when": "You want coding or creative agents to generate or edit video, image, and audio assets over Remote MCP."
+  },
+  {
+    "name": "Mario Radar",
+    "url": "https://github.com/SimplibotAI/mario-plugin",
+    "category": "guardrails-and-privacy",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Plugin and MCP server that alert a coding agent to breaches and flaws in the services and packages a project uses.",
+    "pick_when": "You want your coding agent to hear about a vendor breach and act on it."
   },
   {
     "name": "Marker",
@@ -1922,6 +1948,19 @@
     "health": "ok",
     "blurb": "Python SDK for building agents with a model-driven loop and tools.",
     "pick_when": "You want a simple agent loop that works with several providers."
+  },
+  {
+    "name": "Superagent",
+    "url": "https://github.com/pungme/superagent-desktop",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive.",
+    "pick_when": "You want one chat to split a job across several coding agents on macOS, or on Windows in beta."
   },
   {
     "name": "Supposing",
