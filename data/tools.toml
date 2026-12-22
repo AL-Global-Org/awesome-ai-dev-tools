@@ -1913,3 +1913,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = false
+
+[[tool]]
+name = "Superagent"
+url = "https://github.com/pungme/superagent-desktop"
+category = "coding-agents"
+blurb = "Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive."
+pick_when = "You want one chat to split a job across several coding agents on macOS, or on Windows in beta."
+pricing = "free"
+open_source = true
+self_hostable = false
+maintainer = true
