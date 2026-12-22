@@ -117,6 +117,19 @@
     "pick_when": "You want AI edits as clean git commits from the terminal."
   },
   {
+    "name": "All AI Data API",
+    "url": "https://allai-api.allaihq.workers.dev",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server and API with 1,385 tools for PDF and Word documents, invoices, quotes and small-business calculators.",
+    "pick_when": "You want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits."
+  },
+  {
     "name": "Arize Phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
     "category": "observability",
