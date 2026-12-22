@@ -1902,3 +1902,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Jiva"
+url = "https://github.com/KarmaloopAI/Jiva"
+category = "agent-frameworks"
+blurb = "Open source autonomous agent for the terminal with a two-agent mode for general tasks and a code mode with LSP integration."
+pick_when = "You want a terminal agent that works with any OpenAI-compatible model provider."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = false

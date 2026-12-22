@@ -819,6 +819,19 @@
     "pick_when": "You want an open source desktop chat app for local models."
   },
   {
+    "name": "Jiva",
+    "url": "https://github.com/KarmaloopAI/Jiva",
+    "category": "agent-frameworks",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": false,
+    "health": "unchecked",
+    "blurb": "Open source autonomous agent for the terminal with a two-agent mode for general tasks and a code mode with LSP integration.",
+    "pick_when": "You want a terminal agent that works with any OpenAI-compatible model provider."
+  },
+  {
     "name": "Kilo Code",
     "url": "https://github.com/Kilo-Org/kilocode",
     "category": "coding-agents",
