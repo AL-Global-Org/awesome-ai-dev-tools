@@ -1933,7 +1933,7 @@
     "pricing": "free",
     "maintainer": true,
     "health": "unchecked",
-    "blurb": "Desktop app that runs Claude Code, Codex and Antigravity agents in parallel git worktrees, with a built-in browser they can drive.",
+    "blurb": "Desktop app that runs Claude Code, Codex and Antigravity agents in parallel Git worktrees, with a built-in browser they can drive.",
     "pick_when": "You want one chat to split a job across several coding agents on macOS, or on Windows in beta."
   },
   {
