@@ -6,7 +6,7 @@ A curated list of AI developer tools: coding agents, SDKs, MCP, gateways, local 
 
 Links go to the project's own repository or site. A weekly check flags archived, moved, broken and stale repositories. Entries are listed alphabetically inside each category and are not ranked.
 
-**172 tools.** Links last checked on 2026-12-14.
+**173 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -43,6 +43,7 @@ Assistants and agents that read, edit and run code in your terminal or editor.
 - [Kilo Code](https://github.com/Kilo-Org/kilocode) - Open source coding agent for VS Code with multiple modes and model providers. Pick it when you want a VS Code agent with an open source codebase. MIT, self-hostable, free.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open platform for software engineering agents that work inside a sandbox. Pick it when you want an agent that takes on whole tasks and runs code safely. MIT, self-hostable, free.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop app that coordinates coding agents such as Claude Code, Codex and OpenCode alongside its own agents. Pick it when you want several agents working on one project from a single desktop app. open source, freemium.
+- [Superagent](https://github.com/pungme/superagent-desktop) - Desktop app that runs Claude Code, Codex and Antigravity agents in parallel git worktrees, with a built-in browser they can drive. Pick it when you want one chat to split a job across several coding agents on macOS, or on Windows in beta. open source, free, maintainer.
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - Research agent that fixes issues in GitHub repositories and is used on SWE-bench. Pick it when you want to study or reproduce an issue-fixing agent. MIT, self-hostable, free.
 - [Vesper](https://github.com/Kernel-Hunter/vesper) - Terminal coding agent with a desktop app that plans before it acts, saves every session and can undo its own edits. Pick it when you want one agent that works with 17 model providers or local Ollama models and keeps a log of what it did. open source, self-hostable, free, maintainer.
 - [Zed](https://github.com/zed-industries/zed) - Fast code editor with built-in AI assistant and agent features. Pick it when you want a native, fast editor with AI built in. custom license, free.
