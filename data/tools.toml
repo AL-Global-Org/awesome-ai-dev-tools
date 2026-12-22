@@ -1935,3 +1935,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "ScrapingRabbit MCP"
+url = "https://github.com/scrapingrabbit/scrapingrabbit-mcp"
+category = "mcp"
+blurb = "Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data."
+pick_when = "You want an agent to read public web data as JSON through one API key instead of running scrapers."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true

@@ -1833,6 +1833,19 @@
     "pick_when": "You want to design agent graphs visually and run them in code."
   },
   {
+    "name": "ScrapingRabbit MCP",
+    "url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data.",
+    "pick_when": "You want an agent to read public web data as JSON through one API key instead of running scrapers."
+  },
+  {
     "name": "Semantic Kernel",
     "url": "https://github.com/microsoft/semantic-kernel",
     "category": "agent-frameworks",
