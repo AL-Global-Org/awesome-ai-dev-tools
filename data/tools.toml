@@ -1935,3 +1935,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Cublet"
+url = "https://github.com/Undertone0809/Cublet"
+category = "mcp"
+blurb = "Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server."
+pick_when = "You want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
