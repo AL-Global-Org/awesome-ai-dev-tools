@@ -1495,6 +1495,19 @@
     "pick_when": "You need to check an exported NeoMundi evidence archive independently of the originating service."
   },
   {
+    "name": "NodeHelix",
+    "url": "https://nodehelix.io/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OpenAI-compatible API for DeepSeek, GLM and Seed chat models, plus Seedream images and Seedance video, on one prepaid key.",
+    "pick_when": "You want DeepSeek, GLM and Seed on one pay-per-use key, topped up by card, QRIS or Indonesian bank transfer."
+  },
+  {
     "name": "Offhand MCP",
     "url": "https://offhandapp.com/mcp",
     "category": "mcp",
