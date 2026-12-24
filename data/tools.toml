@@ -2091,6 +2091,39 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "AI Fusion One"
+url = "https://theaiworldnetwork.com"
+category = "mcp"
+blurb = "Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data."
+pick_when = "You want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "All AI Data API"
+url = "https://allai-api.allaihq.workers.dev"
+category = "mcp"
+blurb = "Hosted remote MCP server and API with 1,000+ tools for PDF and Word documents, invoices, quotes and small-business calculators."
+pick_when = "You want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "ALL AI FORMS"
+url = "https://allaiforms.com"
+category = "mcp"
+blurb = "Hosted remote MCP server and free read-only API for 7,727 blank U.S. government and court forms, templates and guides."
+pick_when = "You want an agent to find the right blank U.S. form or template and its official source."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Nuttle"
 url = "https://github.com/shiyue1250/nuttle"
 category = "mcp"
