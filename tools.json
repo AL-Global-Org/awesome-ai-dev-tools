@@ -1846,6 +1846,19 @@
     "pick_when": "You want to design agent graphs visually and run them in code."
   },
   {
+    "name": "ScrapingRabbit MCP",
+    "url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data.",
+    "pick_when": "You want an agent to read public web data as JSON through one API key instead of running scrapers."
+  },
+  {
     "name": "Semantic Kernel",
     "url": "https://github.com/microsoft/semantic-kernel",
     "category": "agent-frameworks",
@@ -2028,6 +2041,19 @@
     "pick_when": "You want to measure how well an agent fixes real issues."
   },
   {
+    "name": "Taskade CLI",
+    "url": "https://github.com/taskade/cli",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection.",
+    "pick_when": "You want to connect a coding client to Taskade with one command and see the change before it is made."
+  },
+  {
     "name": "Temporal",
     "url": "https://github.com/temporalio/temporal",
     "category": "workflows",
@@ -2065,6 +2091,19 @@
     "health": "ok",
     "blurb": "PyTorch-native library for fine-tuning language models.",
     "pick_when": "You want clear PyTorch code for tuning recipes."
+  },
+  {
+    "name": "traceroot",
+    "url": "https://github.com/traceroot-ai/traceroot",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open source platform for tracing AI agents, checking production runs with LLM-judged detectors and running evals on datasets.",
+    "pick_when": "You want tracing, production checks and dataset evals for agents in one self-hostable tool."
   },
   {
     "name": "Transformers",
