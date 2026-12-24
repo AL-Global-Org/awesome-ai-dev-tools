@@ -1761,6 +1761,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "Autotouch AI"
+url = "https://github.com/Autotouch-AI/autotouch-mcp"
+category = "mcp"
+blurb = "Hosted MCP server for B2B sales outreach: account research, verified contact enrichment and multichannel sequences, over OAuth."
+pick_when = "You want an AI assistant to query account research, enrich leads, draft outbound sequences, and manage CRM records with human approval before anything is sent."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Enhanciar"
 url = "https://github.com/enhanciar/enhanciar-mcp"
 category = "mcp"

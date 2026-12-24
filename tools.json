@@ -156,6 +156,19 @@
     "pick_when": "You want quick scorers for factuality, similarity and more."
   },
   {
+    "name": "Autotouch AI",
+    "url": "https://github.com/Autotouch-AI/autotouch-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for B2B sales outreach: account research, verified contact enrichment and multichannel sequences, over OAuth.",
+    "pick_when": "You want an AI assistant to query account research, enrich leads, draft outbound sequences, and manage CRM records with human approval before anything is sent."
+  },
+  {
     "name": "Axolotl",
     "url": "https://github.com/axolotl-ai-cloud/axolotl",
     "category": "fine-tuning",
