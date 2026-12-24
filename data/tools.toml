@@ -2056,3 +2056,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "CorpusIQ"
+url = "https://corpusiq.io"
+category = "mcp"
+blurb = "Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial."
+pick_when = "You want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
