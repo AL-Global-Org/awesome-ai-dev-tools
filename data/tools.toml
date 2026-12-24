@@ -1783,6 +1783,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "Forgetless"
+url = "https://github.com/pzzaworks/forgetless"
+category = "rag-and-data"
+blurb = "Rust library, HTTP server and MCP server that ranks and chunks files, PDFs and code to fit a token budget."
+pick_when = "You need to fit large documents into a fixed context budget without calling a hosted API."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Outrun AI"
 url = "https://outrun.to"
 category = "llm-gateways"
@@ -1915,6 +1926,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Astreus"
+url = "https://github.com/astreus-ai/astreus"
+category = "agent-frameworks"
+blurb = "TypeScript framework for agents with sub-agent delegation, persistent memory, graph workflows and MCP tools."
+pick_when = "You build agents in TypeScript and want memory and delegation backed by SQLite or PostgreSQL."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Superagent"
 url = "https://github.com/pungme/superagent-desktop"
 category = "coding-agents"
@@ -1923,6 +1945,17 @@ pick_when = "You want one chat to split a job across several coding agents on ma
 pricing = "free"
 open_source = true
 self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "PzzaCode"
+url = "https://github.com/pzzaworks/pzza-code"
+category = "coding-agents"
+blurb = "Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review."
+pick_when = "You run several coding agents at once on a Mac and want them to keep running when the app closes."
+pricing = "free"
+open_source = true
+self_hostable = true
 maintainer = true
 
 [[tool]]
