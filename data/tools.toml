@@ -2034,3 +2034,14 @@ pricing = "paid"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Memos MCP"
+url = "https://memos.day/docs/integrations/mcp/"
+category = "mcp"
+blurb = "Separate Rust fork of usememos/memos: a hosted notebook for thoughts, photos and voice notes with a 36-tool MCP server."
+pick_when = "You want AI agents to search, capture, and organize personal notes and voice transcripts over Streamable HTTP MCP."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true

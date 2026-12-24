@@ -1365,6 +1365,19 @@
     "pick_when": "You want agents to keep user preferences and facts."
   },
   {
+    "name": "Memos MCP",
+    "url": "https://memos.day/docs/integrations/mcp/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Separate Rust fork of usememos/memos: a hosted notebook for thoughts, photos and voice notes with a 36-tool MCP server.",
+    "pick_when": "You want AI agents to search, capture, and organize personal notes and voice transcripts over Streamable HTTP MCP."
+  },
+  {
     "name": "Midscene",
     "url": "https://github.com/web-infra-dev/midscene",
     "category": "browser-agents",
