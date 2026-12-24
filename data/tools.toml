@@ -1937,6 +1937,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "traceroot"
+url = "https://github.com/traceroot-ai/traceroot"
+category = "observability"
+blurb = "Open source platform for tracing AI agents, checking production runs with LLM-judged detectors and running evals on datasets."
+pick_when = "You want tracing, production checks and dataset evals for agents in one self-hostable tool."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Taskade CLI"
 url = "https://github.com/taskade/cli"
 category = "mcp"

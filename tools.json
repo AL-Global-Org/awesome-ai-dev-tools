@@ -2067,6 +2067,19 @@
     "pick_when": "You want clear PyTorch code for tuning recipes."
   },
   {
+    "name": "traceroot",
+    "url": "https://github.com/traceroot-ai/traceroot",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open source platform for tracing AI agents, checking production runs with LLM-judged detectors and running evals on datasets.",
+    "pick_when": "You want tracing, production checks and dataset evals for agents in one self-hostable tool."
+  },
+  {
     "name": "Transformers",
     "url": "https://github.com/huggingface/transformers",
     "category": "fine-tuning",
