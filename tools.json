@@ -91,6 +91,19 @@
     "pick_when": "You want evals for a production agent that stay in step with real conversations without writing them by hand."
   },
   {
+    "name": "AI Fusion One",
+    "url": "https://theaiworldnetwork.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data.",
+    "pick_when": "You want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint."
+  },
+  {
     "name": "ai-panel",
     "url": "https://github.com/ai-dashboad/ai-panel",
     "category": "llm-gateways",
@@ -126,7 +139,7 @@
     "pricing": "freemium",
     "maintainer": true,
     "health": "unchecked",
-    "blurb": "Hosted remote MCP server and API with 1,385 tools for PDF and Word documents, invoices, quotes and small-business calculators.",
+    "blurb": "Hosted remote MCP server and API with 1,000+ tools for PDF and Word documents, invoices, quotes and small-business calculators.",
     "pick_when": "You want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits."
   },
   {
@@ -143,6 +156,19 @@
     "pick_when": "You want local tracing and evaluation while developing."
   },
   {
+    "name": "Astreus",
+    "url": "https://github.com/astreus-ai/astreus",
+    "category": "agent-frameworks",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "TypeScript framework for agents with sub-agent delegation, persistent memory, graph workflows and MCP tools.",
+    "pick_when": "You build agents in TypeScript and want memory and delegation backed by SQLite or PostgreSQL."
+  },
+  {
     "name": "autoevals",
     "url": "https://github.com/braintrustdata/autoevals",
     "category": "evals-and-red-teaming",
@@ -154,6 +180,19 @@
     "health": "ok",
     "blurb": "Library of ready-made scorers for model outputs.",
     "pick_when": "You want quick scorers for factuality, similarity and more."
+  },
+  {
+    "name": "Autotouch AI",
+    "url": "https://github.com/Autotouch-AI/autotouch-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted MCP server for B2B sales outreach: account research, verified contact enrichment and multichannel sequences, over OAuth.",
+    "pick_when": "You want an AI assistant to query account research, enrich leads, draft outbound sequences, and manage CRM records with human approval before anything is sent."
   },
   {
     "name": "Axolotl",
@@ -232,6 +271,19 @@
     "health": "ok",
     "blurb": "Hosted headless browsers for agents and automation.",
     "pick_when": "You want managed browsers and accept a paid service."
+  },
+  {
+    "name": "Can MCP",
+    "url": "https://can.zeeland.studio/mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK.",
+    "pick_when": "You want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas."
   },
   {
     "name": "Chroma",
@@ -364,6 +416,19 @@
     "pick_when": "You want chat and autocomplete in your editor with your own models."
   },
   {
+    "name": "CorpusIQ",
+    "url": "https://corpusiq.io",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial.",
+    "pick_when": "You want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number."
+  },
+  {
     "name": "Crawl4AI",
     "url": "https://github.com/unclecode/crawl4ai",
     "category": "rag-and-data",
@@ -401,6 +466,19 @@
     "health": "ok",
     "blurb": "Terminal coding agent with a polished interface that works with many model providers.",
     "pick_when": "You want a terminal agent with a nice interface and model choice."
+  },
+  {
+    "name": "Cublet",
+    "url": "https://github.com/Undertone0809/Cublet",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server.",
+    "pick_when": "You want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches."
   },
   {
     "name": "Cursor",
@@ -555,8 +633,21 @@
     "pricing": "freemium",
     "maintainer": false,
     "health": "ok",
-    "blurb": "Turns websites into clean Markdown and structured data for models.",
-    "pick_when": "You need to crawl sites to feed a model."
+    "blurb": "Web data API, CLI, and MCP for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor, turning sites into Markdown or JSON.",
+    "pick_when": "You want live web data and browser automation through one API."
+  },
+  {
+    "name": "Forgetless",
+    "url": "https://github.com/pzzaworks/forgetless",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Rust library, HTTP server and MCP server that ranks and chunks files, PDFs and code to fit a token budget.",
+    "pick_when": "You need to fit large documents into a fixed context budget without calling a hosted API."
   },
   {
     "name": "garak",
@@ -765,6 +856,19 @@
     "health": "ok",
     "blurb": "Open source platform for logging and monitoring LLM requests.",
     "pick_when": "You want request logging with a proxy and a dashboard."
+  },
+  {
+    "name": "Improvado MCP",
+    "url": "https://github.com/tekliner/improvado-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace.",
+    "pick_when": "You are building an assistant that compares campaign data across connected ad and analytics sources."
   },
   {
     "name": "Inngest",
@@ -1326,6 +1430,19 @@
     "pick_when": "You want agents to keep user preferences and facts."
   },
   {
+    "name": "Memos MCP",
+    "url": "https://memos.day/docs/integrations/mcp/",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Separate Rust fork of usememos/memos: a hosted notebook for thoughts, photos and voice notes with a 36-tool MCP server.",
+    "pick_when": "You want AI agents to search, capture, and organize personal notes and voice transcripts over Streamable HTTP MCP."
+  },
+  {
     "name": "Midscene",
     "url": "https://github.com/web-infra-dev/midscene",
     "category": "browser-agents",
@@ -1467,6 +1584,19 @@
     "health": "unchecked",
     "blurb": "Apache-2.0 CLI for locally verifying signatures and integrity of AI evidence archives.",
     "pick_when": "You need to check an exported NeoMundi evidence archive independently of the originating service."
+  },
+  {
+    "name": "NodeHelix",
+    "url": "https://nodehelix.io/",
+    "category": "llm-gateways",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OpenAI-compatible API for DeepSeek, GLM and Seed chat models, plus Seedream images and Seedance video, on one prepaid key.",
+    "pick_when": "You want DeepSeek, GLM and Seed on one pay-per-use key, topped up by card, QRIS or Indonesian bank transfer."
   },
   {
     "name": "Offhand MCP",
@@ -1781,6 +1911,19 @@
     "pick_when": "You want type-checked agents in a Pydantic-style codebase."
   },
   {
+    "name": "PzzaCode",
+    "url": "https://github.com/pzzaworks/pzza-code",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review.",
+    "pick_when": "You run several coding agents at once on a Mac and want them to keep running when the app closes."
+  },
+  {
     "name": "Qdrant",
     "url": "https://github.com/qdrant/qdrant",
     "category": "rag-and-data",
@@ -1844,6 +1987,19 @@
     "health": "ok",
     "blurb": "Visual programming environment for building AI agent graphs.",
     "pick_when": "You want to design agent graphs visually and run them in code."
+  },
+  {
+    "name": "ScrapingRabbit MCP",
+    "url": "https://github.com/scrapingrabbit/scrapingrabbit-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data.",
+    "pick_when": "You want an agent to read public web data as JSON through one API key instead of running scrapers."
   },
   {
     "name": "Semantic Kernel",
@@ -2028,6 +2184,19 @@
     "pick_when": "You want to measure how well an agent fixes real issues."
   },
   {
+    "name": "Taskade CLI",
+    "url": "https://github.com/taskade/cli",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection.",
+    "pick_when": "You want to connect a coding client to Taskade with one command and see the change before it is made."
+  },
+  {
     "name": "Temporal",
     "url": "https://github.com/temporalio/temporal",
     "category": "workflows",
@@ -2065,6 +2234,19 @@
     "health": "ok",
     "blurb": "PyTorch-native library for fine-tuning language models.",
     "pick_when": "You want clear PyTorch code for tuning recipes."
+  },
+  {
+    "name": "traceroot",
+    "url": "https://github.com/traceroot-ai/traceroot",
+    "category": "observability",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Open source platform for tracing AI agents, checking production runs with LLM-judged detectors and running evals on datasets.",
+    "pick_when": "You want tracing, production checks and dataset evals for agents in one self-hostable tool."
   },
   {
     "name": "Transformers",
@@ -2221,6 +2403,19 @@
     "health": "ok",
     "blurb": "High-throughput serving engine for large language models.",
     "pick_when": "You serve models to many users on GPUs."
+  },
+  {
+    "name": "Voice Agent Benchmark Landscape",
+    "url": "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Source-audited MIT catalog and Node CLI mapping 16 open speech, ASR, full-duplex dialogue, and voice-agent benchmarks.",
+    "pick_when": "You need to pick public benchmarks for voice agents, dictation, or meeting transcription without relying on one leaderboard."
   },
   {
     "name": "Weave",

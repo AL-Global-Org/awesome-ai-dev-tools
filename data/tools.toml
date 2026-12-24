@@ -950,8 +950,8 @@ maintainer = false
 name = "Firecrawl"
 url = "https://github.com/firecrawl/firecrawl"
 category = "rag-and-data"
-blurb = "Turns websites into clean Markdown and structured data for models."
-pick_when = "You need to crawl sites to feed a model."
+blurb = "Web data API, CLI, and MCP for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor, turning sites into Markdown or JSON."
+pick_when = "You want live web data and browser automation through one API."
 pricing = "freemium"
 open_source = true
 self_hostable = true
@@ -1761,6 +1761,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "Autotouch AI"
+url = "https://github.com/Autotouch-AI/autotouch-mcp"
+category = "mcp"
+blurb = "Hosted MCP server for B2B sales outreach: account research, verified contact enrichment and multichannel sequences, over OAuth."
+pick_when = "You want an AI assistant to query account research, enrich leads, draft outbound sequences, and manage CRM records with human approval before anything is sent."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "Enhanciar"
 url = "https://github.com/enhanciar/enhanciar-mcp"
 category = "mcp"
@@ -1780,6 +1791,17 @@ pick_when = "You need YouTube video transcripts and video search in an agent or 
 pricing = "freemium"
 open_source = false
 self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Forgetless"
+url = "https://github.com/pzzaworks/forgetless"
+category = "rag-and-data"
+blurb = "Rust library, HTTP server and MCP server that ranks and chunks files, PDFs and code to fit a token budget."
+pick_when = "You need to fit large documents into a fixed context budget without calling a hosted API."
+pricing = "free"
+open_source = true
+self_hostable = true
 maintainer = true
 
 [[tool]]
@@ -1882,6 +1904,17 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "NodeHelix"
+url = "https://nodehelix.io/"
+category = "llm-gateways"
+blurb = "Hosted OpenAI-compatible API for DeepSeek, GLM and Seed chat models, plus Seedream images and Seedance video, on one prepaid key."
+pick_when = "You want DeepSeek, GLM and Seed on one pay-per-use key, topped up by card, QRIS or Indonesian bank transfer."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "traxy MCP"
 url = "https://github.com/traxy-ai/traxy-plugin"
 category = "mcp"
@@ -1915,6 +1948,17 @@ self_hostable = true
 maintainer = false
 
 [[tool]]
+name = "Astreus"
+url = "https://github.com/astreus-ai/astreus"
+category = "agent-frameworks"
+blurb = "TypeScript framework for agents with sub-agent delegation, persistent memory, graph workflows and MCP tools."
+pick_when = "You build agents in TypeScript and want memory and delegation backed by SQLite or PostgreSQL."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
 name = "Superagent"
 url = "https://github.com/pungme/superagent-desktop"
 category = "coding-agents"
@@ -1923,6 +1967,17 @@ pick_when = "You want one chat to split a job across several coding agents on ma
 pricing = "free"
 open_source = true
 self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "PzzaCode"
+url = "https://github.com/pzzaworks/pzza-code"
+category = "coding-agents"
+blurb = "Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review."
+pick_when = "You run several coding agents at once on a Mac and want them to keep running when the app closes."
+pricing = "free"
+open_source = true
+self_hostable = true
 maintainer = true
 
 [[tool]]
@@ -1937,10 +1992,120 @@ self_hostable = false
 maintainer = true
 
 [[tool]]
+name = "traceroot"
+url = "https://github.com/traceroot-ai/traceroot"
+category = "observability"
+blurb = "Open source platform for tracing AI agents, checking production runs with LLM-judged detectors and running evals on datasets."
+pick_when = "You want tracing, production checks and dataset evals for agents in one self-hostable tool."
+pricing = "freemium"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Taskade CLI"
+url = "https://github.com/taskade/cli"
+category = "mcp"
+blurb = "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection."
+pick_when = "You want to connect a coding client to Taskade with one command and see the change before it is made."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Voice Agent Benchmark Landscape"
+url = "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape"
+category = "evals-and-red-teaming"
+blurb = "Source-audited MIT catalog and Node CLI mapping 16 open speech, ASR, full-duplex dialogue, and voice-agent benchmarks."
+pick_when = "You need to pick public benchmarks for voice agents, dictation, or meeting transcription without relying on one leaderboard."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Improvado MCP"
+url = "https://github.com/tekliner/improvado-mcp"
+category = "mcp"
+blurb = "Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace."
+pick_when = "You are building an assistant that compares campaign data across connected ad and analytics sources."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Memos MCP"
+url = "https://memos.day/docs/integrations/mcp/"
+category = "mcp"
+blurb = "Separate Rust fork of usememos/memos: a hosted notebook for thoughts, photos and voice notes with a 36-tool MCP server."
+pick_when = "You want AI agents to search, capture, and organize personal notes and voice transcripts over Streamable HTTP MCP."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "ScrapingRabbit MCP"
+url = "https://github.com/scrapingrabbit/scrapingrabbit-mcp"
+category = "mcp"
+blurb = "Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data."
+pick_when = "You want an agent to read public web data as JSON through one API key instead of running scrapers."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "CorpusIQ"
+url = "https://corpusiq.io"
+category = "mcp"
+blurb = "Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial."
+pick_when = "You want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "Cublet"
+url = "https://github.com/Undertone0809/Cublet"
+category = "mcp"
+blurb = "Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server."
+pick_when = "You want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
+
+[[tool]]
+name = "Can MCP"
+url = "https://can.zeeland.studio/mcp"
+category = "mcp"
+blurb = "Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK."
+pick_when = "You want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
+name = "AI Fusion One"
+url = "https://theaiworldnetwork.com"
+category = "mcp"
+blurb = "Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data."
+pick_when = "You want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
+
+[[tool]]
 name = "All AI Data API"
 url = "https://allai-api.allaihq.workers.dev"
 category = "mcp"
-blurb = "Hosted remote MCP server and API with 1,385 tools for PDF and Word documents, invoices, quotes and small-business calculators."
+blurb = "Hosted remote MCP server and API with 1,000+ tools for PDF and Word documents, invoices, quotes and small-business calculators."
 pick_when = "You want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits."
 pricing = "freemium"
 open_source = false
