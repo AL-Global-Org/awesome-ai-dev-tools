@@ -1979,3 +1979,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Taskade CLI"
+url = "https://github.com/taskade/cli"
+category = "mcp"
+blurb = "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection."
+pick_when = "You want to connect a coding client to Taskade with one command and see the change before it is made."
+pricing = "freemium"
+open_source = true
+self_hostable = false
+maintainer = true

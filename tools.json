@@ -2054,6 +2054,19 @@
     "pick_when": "You want to measure how well an agent fixes real issues."
   },
   {
+    "name": "Taskade CLI",
+    "url": "https://github.com/taskade/cli",
+    "category": "mcp",
+    "license": null,
+    "open_source": true,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection.",
+    "pick_when": "You want to connect a coding client to Taskade with one command and see the change before it is made."
+  },
+  {
     "name": "Temporal",
     "url": "https://github.com/temporalio/temporal",
     "category": "workflows",
