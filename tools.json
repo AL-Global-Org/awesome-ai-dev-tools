@@ -130,6 +130,19 @@
     "pick_when": "You want local tracing and evaluation while developing."
   },
   {
+    "name": "Astreus",
+    "url": "https://github.com/astreus-ai/astreus",
+    "category": "agent-frameworks",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "TypeScript framework for agents with sub-agent delegation, persistent memory, graph workflows and MCP tools.",
+    "pick_when": "You build agents in TypeScript and want memory and delegation backed by SQLite or PostgreSQL."
+  },
+  {
     "name": "autoevals",
     "url": "https://github.com/braintrustdata/autoevals",
     "category": "evals-and-red-teaming",
@@ -544,6 +557,19 @@
     "health": "ok",
     "blurb": "Turns websites into clean Markdown and structured data for models.",
     "pick_when": "You need to crawl sites to feed a model."
+  },
+  {
+    "name": "Forgetless",
+    "url": "https://github.com/pzzaworks/forgetless",
+    "category": "rag-and-data",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Rust library, HTTP server and MCP server that ranks and chunks files, PDFs and code to fit a token budget.",
+    "pick_when": "You need to fit large documents into a fixed context budget without calling a hosted API."
   },
   {
     "name": "garak",
@@ -1766,6 +1792,19 @@
     "health": "ok",
     "blurb": "Python agent framework built around typed inputs and outputs.",
     "pick_when": "You want type-checked agents in a Pydantic-style codebase."
+  },
+  {
+    "name": "PzzaCode",
+    "url": "https://github.com/pzzaworks/pzza-code",
+    "category": "coding-agents",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Desktop app for macOS that runs 29 coding agents side by side in tmux-backed terminals, with git worktree tasks and diff review.",
+    "pick_when": "You run several coding agents at once on a Mac and want them to keep running when the app closes."
   },
   {
     "name": "Qdrant",
