@@ -39,3 +39,7 @@ uv run python scripts/render.py
 ```
 
 Open the link and read the project before you submit. Pull requests run validation, a drift check and `awesome-lint`.
+
+## Related lists
+
+Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
