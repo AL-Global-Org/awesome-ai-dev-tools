@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**181 tools.** Links last checked on 2026-12-14.
+**182 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -192,6 +192,7 @@ Measure model and application quality, and test them for weaknesses.
 - [Supposing](https://github.com/simulplatform-ai/supposing) - Python library and CLI that ranks texts by pairwise LLM-judge comparisons against a rubric, with a confidence interval on every rank. Pick it when you want to compare rerankers, retriever configs or prompts without relevance labels and see where the judge cannot tell them apart. open source, self-hostable, freemium, maintainer.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Benchmark of real GitHub issues for testing coding agents. Pick it when you want to measure how well an agent fixes real issues. MIT, self-hostable, free.
 - [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM application experiments. Pick it when you want feedback functions to compare app versions. MIT, self-hostable, free.
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - Source-audited MIT catalog and Node CLI mapping 16 open speech, ASR, full-duplex dialogue, and voice-agent benchmarks. Pick it when you need to pick public benchmarks for voice agents, dictation, or meeting transcription without relying on one leaderboard. open source, self-hostable, free, maintainer.
 
 ## Observability
 

@@ -1990,3 +1990,14 @@ pricing = "freemium"
 open_source = true
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "Voice Agent Benchmark Landscape"
+url = "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape"
+category = "evals-and-red-teaming"
+blurb = "Source-audited MIT catalog and Node CLI mapping 16 open speech, ASR, full-duplex dialogue, and voice-agent benchmarks."
+pick_when = "You need to pick public benchmarks for voice agents, dictation, or meeting transcription without relying on one leaderboard."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
