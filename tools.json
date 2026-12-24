@@ -787,7 +787,7 @@
     "open_source": false,
     "self_hostable": false,
     "pricing": "paid",
-    "maintainer": false,
+    "maintainer": true,
     "health": "unchecked",
     "blurb": "Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace.",
     "pick_when": "You are building an assistant that compares campaign data across connected ad and analytics sources."
@@ -2286,6 +2286,19 @@
     "health": "ok",
     "blurb": "High-throughput serving engine for large language models.",
     "pick_when": "You serve models to many users on GPUs."
+  },
+  {
+    "name": "Voice Agent Benchmark Landscape",
+    "url": "https://github.com/Sophon-LLC/voice-agent-benchmark-landscape",
+    "category": "evals-and-red-teaming",
+    "license": null,
+    "open_source": true,
+    "self_hostable": true,
+    "pricing": "free",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Source-audited MIT catalog and Node CLI mapping 16 open speech, ASR, full-duplex dialogue, and voice-agent benchmarks.",
+    "pick_when": "You need to pick public benchmarks for voice agents, dictation, or meeting transcription without relying on one leaderboard."
   },
   {
     "name": "Weave",

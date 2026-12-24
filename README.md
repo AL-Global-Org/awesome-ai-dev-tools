@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**182 tools.** Links last checked on 2026-12-14.
+**183 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -92,7 +92,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - GitHub's official MCP server for repositories, issues and pull requests. Pick it when you want an agent to work with GitHub through MCP. MIT, self-hostable, free.
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth health MCP server and 5 agent skills covering WHO Asia-Pacific cutoffs, clinical calculators, and Vietnam provider lookups. Pick it when you want an agent to check Asia-Pacific clinical metrics or Vietnam care info over Remote MCP without API keys. open source, free, maintainer.
-- [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace. Pick it when you are building an assistant that compares campaign data across connected ad and analytics sources. closed source, paid.
+- [Improvado MCP](https://github.com/tekliner/improvado-mcp) - Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace. Pick it when you are building an assistant that compares campaign data across connected ad and analytics sources. closed source, paid, maintainer.
 - [Magic Hour MCP](https://github.com/magichourhq/magic-hour-mcp) - Hosted MCP server for generating and editing AI video, images, and audio via the Magic Hour API. Pick it when you want coding or creative agents to generate or edit video, image, and audio assets over Remote MCP. open source, freemium, maintainer.
 - [MCP Go SDK](https://github.com/modelcontextprotocol/go-sdk) - Official Go SDK for the Model Context Protocol. Pick it when you build MCP servers or clients in Go. custom license, self-hostable, free.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Visual tool for testing and debugging MCP servers. Pick it when you are developing an MCP server and want to try its tools. custom license, self-hostable, free.
@@ -193,6 +193,7 @@ Measure model and application quality, and test them for weaknesses.
 - [Supposing](https://github.com/simulplatform-ai/supposing) - Python library and CLI that ranks texts by pairwise LLM-judge comparisons against a rubric, with a confidence interval on every rank. Pick it when you want to compare rerankers, retriever configs or prompts without relevance labels and see where the judge cannot tell them apart. open source, self-hostable, freemium, maintainer.
 - [SWE-bench](https://github.com/SWE-bench/SWE-bench) - Benchmark of real GitHub issues for testing coding agents. Pick it when you want to measure how well an agent fixes real issues. MIT, self-hostable, free.
 - [TruLens](https://github.com/truera/trulens) - Library for evaluating and tracking LLM application experiments. Pick it when you want feedback functions to compare app versions. MIT, self-hostable, free.
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - Source-audited MIT catalog and Node CLI mapping 16 open speech, ASR, full-duplex dialogue, and voice-agent benchmarks. Pick it when you need to pick public benchmarks for voice agents, dictation, or meeting transcription without relying on one leaderboard. open source, self-hostable, free, maintainer.
 
 ## Observability
 
