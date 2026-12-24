@@ -2078,3 +2078,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Can MCP"
+url = "https://can.zeeland.studio/mcp"
+category = "mcp"
+blurb = "Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK."
+pick_when = "You want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas."
+pricing = "free"
+open_source = false
+self_hostable = false
+maintainer = true
