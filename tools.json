@@ -143,6 +143,19 @@
     "pick_when": "You want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits."
   },
   {
+    "name": "ALL AI FORMS",
+    "url": "https://allaiforms.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server and free read-only API for 7,727 blank U.S. government and court forms, templates and guides.",
+    "pick_when": "You want an agent to find the right blank U.S. form or template and its official source."
+  },
+  {
     "name": "Arize Phoenix",
     "url": "https://github.com/Arize-ai/phoenix",
     "category": "observability",
