@@ -780,6 +780,19 @@
     "pick_when": "You want request logging with a proxy and a dashboard."
   },
   {
+    "name": "Improvado MCP",
+    "url": "https://github.com/tekliner/improvado-mcp",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "paid",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace.",
+    "pick_when": "You are building an assistant that compares campaign data across connected ad and analytics sources."
+  },
+  {
     "name": "Inngest",
     "url": "https://github.com/inngest/inngest",
     "category": "workflows",

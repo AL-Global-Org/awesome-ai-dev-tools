@@ -2001,3 +2001,14 @@ pricing = "free"
 open_source = true
 self_hostable = true
 maintainer = true
+
+[[tool]]
+name = "Improvado MCP"
+url = "https://github.com/tekliner/improvado-mcp"
+category = "mcp"
+blurb = "Hosted OAuth MCP server that lets AI clients query marketing data from a connected Improvado workspace."
+pick_when = "You are building an assistant that compares campaign data across connected ad and analytics sources."
+pricing = "paid"
+open_source = false
+self_hostable = false
+maintainer = true
