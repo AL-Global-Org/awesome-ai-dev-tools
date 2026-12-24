@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**191 tools.** Links last checked on 2026-12-14.
+**192 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -85,6 +85,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 
 - [A7s Analytics](https://a7s.ai/docs/mcp) - Hosted Remote MCP server for web analytics, AI crawler tracking, Search Console SEO, and revenue attribution over Streamable HTTP. Pick it when you want coding agents to query live site traffic, AI bot visits, SEO queries, and revenue via OAuth 2.1 or an API key. closed source, freemium, maintainer.
 - [AI Fusion One](https://theaiworldnetwork.com) - Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data. Pick it when you want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint. closed source, freemium, maintainer.
+- [All AI Data API](https://allai-api.allaihq.workers.dev) - Hosted remote MCP server and API with 1,000+ tools for PDF and Word documents, invoices, quotes and small-business calculators. Pick it when you want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits. closed source, freemium, maintainer.
 - [Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp) - Hosted MCP server for B2B sales outreach: account research, verified contact enrichment and multichannel sequences, over OAuth. Pick it when you want an AI assistant to query account research, enrich leads, draft outbound sequences, and manage CRM records with human approval before anything is sent. closed source, freemium, maintainer.
 - [BlenderAPI](https://blenderapi.com/mcp) - Hosted MCP server that renders .blend files with Blender Cycles on NVIDIA GPUs, with free quotes and a hard spend cap. Pick it when you want a coding agent to render a finished Blender scene without running a GPU yourself, and to stop at a quoted spending limit. closed source, paid, maintainer.
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK. Pick it when you want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas. closed source, free, maintainer.

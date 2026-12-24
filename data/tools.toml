@@ -2100,3 +2100,14 @@ pricing = "freemium"
 open_source = false
 self_hostable = false
 maintainer = true
+
+[[tool]]
+name = "All AI Data API"
+url = "https://allai-api.allaihq.workers.dev"
+category = "mcp"
+blurb = "Hosted remote MCP server and API with 1,000+ tools for PDF and Word documents, invoices, quotes and small-business calculators."
+pick_when = "You want an agent to produce finished documents, invoices or quotes, with a free daily trial and prepaid credits."
+pricing = "freemium"
+open_source = false
+self_hostable = false
+maintainer = true
