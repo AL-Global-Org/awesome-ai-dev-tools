@@ -91,6 +91,19 @@
     "pick_when": "You want evals for a production agent that stay in step with real conversations without writing them by hand."
   },
   {
+    "name": "AI Fusion One",
+    "url": "https://theaiworldnetwork.com",
+    "category": "mcp",
+    "license": null,
+    "open_source": false,
+    "self_hostable": false,
+    "pricing": "freemium",
+    "maintainer": true,
+    "health": "unchecked",
+    "blurb": "Hosted remote MCP server and pay-per-call API with 366 live services for company and product lookups, supplier checks and public data.",
+    "pick_when": "You want an agent to pull sourced company, supplier or public-data evidence through one remote MCP endpoint."
+  },
+  {
     "name": "ai-panel",
     "url": "https://github.com/ai-dashboad/ai-panel",
     "category": "llm-gateways",
