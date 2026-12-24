@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**188 tools.** Links last checked on 2026-12-14.
+**189 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -89,6 +89,7 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
 - [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.
 - [CorpusIQ](https://corpusiq.io) - Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial. Pick it when you want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number. closed source, paid, maintainer.
+- [Cublet](https://github.com/Undertone0809/Cublet) - Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server. Pick it when you want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches. open source, self-hostable, free, maintainer.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker's gateway for running and managing MCP servers in containers. Pick it when you want MCP servers isolated in containers. MIT, self-hostable, free.
 - [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) - Hosted MCP server for a company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link. Pick it when you want Claude or Cursor to ask what your team already decided and get the thread or PR behind it. closed source, paid, maintainer.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
