@@ -1579,7 +1579,7 @@
     "license": null,
     "open_source": true,
     "self_hostable": true,
-    "pricing": "free",
+    "pricing": "freemium",
     "maintainer": true,
     "health": "unchecked",
     "blurb": "Desktop app with a local MCP server that lets agents search the posts, chats, videos and email its user has viewed.",
