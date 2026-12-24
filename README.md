@@ -8,7 +8,7 @@ Links go to the project's own repository or site. A weekly check flags archived,
 
 Built an AI agent or agent framework? Also add it to [awesome-ai-agents](https://github.com/NHTanvir/awesome-ai-agents); coding agents stay here. Built an AI gateway or LLM router? Also add it to [awesome-ai-gateways](https://github.com/NHTanvir/awesome-ai-gateways).
 
-**177 tools.** Links last checked on 2026-12-14.
+**182 tools.** Links last checked on 2026-12-14.
 
 ## Contents
 
@@ -86,6 +86,8 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Can MCP](https://can.zeeland.studio/mcp) - Local-first infinite canvas for notes, mind maps, and flowcharts with a built-in MCP server and React SDK. Pick it when you want coding agents to read selected cards, create notes, and arrange visual flowcharts or mind maps on a local canvas. closed source, free, maintainer.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search. Pick it when you want lessons your coding agents save to stay tied to the code and get flagged when that code changes. open source, self-hostable, free, maintainer.
 - [Context7](https://github.com/upstash/context7) - MCP server that gives agents up-to-date library documentation. Pick it when you want agents to read current docs instead of relying on memory. MIT, free.
+- [CorpusIQ](https://corpusiq.io) - Hosted remote MCP server for business data: 40+ sources like QuickBooks, Shopify and Gmail, source-cited answers, 30-day free trial. Pick it when you want ChatGPT, Claude or Perplexity to answer from your live business systems and show the records behind each number. closed source, paid, maintainer.
+- [Cublet](https://github.com/Undertone0809/Cublet) - Open-source macOS disk space analyzer and rebuildable cache cleaner with a standalone Rust MCP server. Pick it when you want Claude Code, Cursor, or Codex to inspect APFS disk growth and safely reclaim Xcode, Docker, and AI tool caches. open source, self-hostable, free, maintainer.
 - [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker's gateway for running and managing MCP servers in containers. Pick it when you want MCP servers isolated in containers. MIT, self-hostable, free.
 - [Enhanciar](https://github.com/enhanciar/enhanciar-mcp) - Hosted MCP server for a company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link. Pick it when you want Claude or Cursor to ask what your team already decided and get the thread or PR behind it. closed source, paid, maintainer.
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - High-level Python framework for building MCP servers quickly. Pick it when you want the shortest path to a Python MCP server. Apache-2.0, self-hostable, free.
@@ -105,6 +107,8 @@ Servers, SDKs and tools for the Model Context Protocol (MCP).
 - [Offhand MCP](https://offhandapp.com/mcp) - Free MCP server that lets AI agents work together like a team, handing tasks to each other from Muse, ChatGPT, Claude, Gemini or Codex. Pick it when you want the coding agents you already use to hand work to each other and report back through one hosted MCP server. closed source, free, maintainer.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - MCP server that lets a model control a browser through Playwright. Pick it when you want an agent to browse and test web pages. Apache-2.0, self-hostable, free.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MIT-licensed MCP server connecting Claude Code, Codex, and MCP agents to local screen history captured by ReMynd. Pick it when you want your coding agent to look up what you saw on screen earlier while working. open source, self-hostable, free, maintainer.
+- [ScrapingRabbit MCP](https://github.com/scrapingrabbit/scrapingrabbit-mcp) - Local MCP server for the ScrapingRabbit web data API, with read-only tools for social, search, shopping and SEO data. Pick it when you want an agent to read public web data as JSON through one API key instead of running scrapers. open source, freemium, maintainer.
+- [Taskade CLI](https://github.com/taskade/cli) - CLI that connects Claude Code, Codex, Grok Build (formerly Cursor) or VS Code to the hosted Taskade MCP server and checks the connection. Pick it when you want to connect a coding client to Taskade with one command and see the change before it is made. open source, freemium, maintainer.
 - [traxy MCP](https://github.com/traxy-ai/traxy-plugin) - Hosted OAuth MCP server and agent plugin for traxy, an AI GTM engine for B2B prospecting, lead discovery and outbound. Pick it when you want your AI agent to find qualified B2B leads, manage ICP scoring, and run LinkedIn and email outbound via MCP. closed source, freemium, maintainer.
 - [ZeroLog Payment Monitor MCP](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server tracking live Swiss and European payment rail status (TWINT, SIC, SEPA, T2, TIPS). Pick it when you want an agent to check live Swiss or European payment outages from official status feeds without an API key. closed source, free, maintainer.
 
@@ -206,6 +210,7 @@ Tracing, logging and monitoring for LLM applications.
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native monitoring for LLMs, vector databases and GPUs. Pick it when you want monitoring that includes GPU and vector database metrics. Apache-2.0, self-hostable, free.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry-based instrumentation for LLM applications. Pick it when you want LLM traces in your existing OpenTelemetry stack. Apache-2.0, self-hostable, free.
 - [Opik](https://github.com/comet-ml/opik) - Open source platform for tracing and evaluating LLM applications. Pick it when you want tracing and evals from the Comet team. Apache-2.0, self-hostable, free.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open source platform for tracing AI agents, checking production runs with LLM-judged detectors and running evals on datasets. Pick it when you want tracing, production checks and dataset evals for agents in one self-hostable tool. open source, self-hostable, freemium, maintainer.
 - [Weave](https://github.com/wandb/weave) - Weights and Biases toolkit for tracing and evaluating LLM applications. Pick it when you use Weights and Biases and want LLM traces there. Apache-2.0, freemium.
 
 ## Guardrails and Privacy
